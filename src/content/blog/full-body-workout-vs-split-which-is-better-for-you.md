@@ -59,7 +59,7 @@ This is where full body plans shine. Miss a day on a body part split and a whole
 
 ## When a full body workout is the better choice
 
-- You’re new to lifting and want to practice the main movements often
+- You’re new to lifting and want to practice the main movements often (this [4-week beginner gym workout plan](/blog/beginner-gym-workout-plan-your-first-4-weeks) is a good place to start)
 - You can only train 2 or 3 days a week
 - Your schedule changes from week to week
 - You also run, play a sport or take classes and need room to recover
