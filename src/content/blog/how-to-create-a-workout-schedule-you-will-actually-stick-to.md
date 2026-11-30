@@ -164,7 +164,7 @@ Don’t try to cram it in by doubling up. Pick up with the next session on your 
 
 ### Can I use a workout schedule maker app?
 
-Yes. Any tool that lets you assign workouts to specific days and see what you completed will help. Paper works too. What matters is that the plan is written down and easy to check.
+Yes. Any tool that lets you assign workouts to specific days and see what you completed will help, and our comparison of the [best workout planner apps for the gym](/blog/best-gym-workout-planner-apps-and-when-you-actually-need-one) shows which type fits you. Paper works too. What matters is that the plan is written down and easy to check.
 
 ## Start your schedule this week
 

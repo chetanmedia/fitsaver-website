@@ -162,7 +162,7 @@ Yes. Short sessions keep the habit alive and still add up over the week. The CDC
 
 ## Start building your workout habit this week
 
-Pick three days, write a cue next to each one and save the 10-minute routine card as your minimum. If you keep finding good workouts on social media, Fitsaver turns those videos into routines you can schedule in Programs, follow with a rep counter and rest timer, and track with streaks so you can see the habit grow. Download it on the [App Store](https://apps.apple.com/us/app/fitsaver-workout-organizer/id6756478119) or [Google Play](https://play.google.com/store/apps/details?id=com.fitsaver.app&referrer=utm_source%3Dblog%26utm_campaign%3Dhow-to-build-a-workout-habit-that-sticks). For more on planning reminders and scheduling, read our guide to [workout reminders and scheduling](/blog/workout-reminders-and-scheduling).
+Pick three days, write a cue next to each one and save the 10-minute routine card as your minimum. If you keep finding good workouts on social media, Fitsaver turns those videos into routines you can schedule in Programs, follow with a rep counter and rest timer, and track with streaks so you can see the habit grow. Download it on the [App Store](https://apps.apple.com/us/app/fitsaver-workout-organizer/id6756478119) or [Google Play](https://play.google.com/store/apps/details?id=com.fitsaver.app&referrer=utm_source%3Dblog%26utm_campaign%3Dhow-to-build-a-workout-habit-that-sticks). For more on planning reminders and scheduling, read our guide to [workout reminders and scheduling](/blog/workout-reminders-and-scheduling). Choosing an app to track it all? See our guide to the [best workout planner apps](/blog/best-gym-workout-planner-apps-and-when-you-actually-need-one).
 
 ## Sources and further reading
 
