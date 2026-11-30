@@ -50,7 +50,7 @@ Doorway or wall-mounted pull-up bars allow users to train upper-body pulling str
 
 ### 5. Jump Rope
 
-Jump ropes deliver high-intensity cardiovascular work with minimal space and cost. They’re great for quick conditioning or as circuit transitions.
+Jump ropes deliver high-intensity cardiovascular work with minimal space and cost. They’re great for quick conditioning or as circuit transitions. New to skipping? Start with this [15-minute jump rope workout for beginners](/blog/jump-rope-workout-for-beginners-a-15-minute-routine).
 
 ### 6. Kettlebell (Optional but Valuable)
 

@@ -129,7 +129,7 @@ Do every move for 30 seconds, rest 15 seconds, then move to the next one. Rest 6
 7. **Plank shoulder tap:** 30 seconds work, 15 seconds rest
 8. **Skater step:** 30 seconds work, 60 seconds rest, then repeat
 
-Need it even quieter? Our [apartment workout](/blog/apartment-workout-a-quiet-no-jump-routine) has a no-jump routine that won’t bother the neighbors. Short on time? See [short and efficient workouts](/blog/short-and-efficient-workouts) for ways to fit training into busy days.
+Need it even quieter? Our [apartment workout](/blog/apartment-workout-a-quiet-no-jump-routine) has a no-jump routine that won’t bother the neighbors. Short on time? See [short and efficient workouts](/blog/short-and-efficient-workouts) for ways to fit training into busy days. Own a rope? Our [beginner jump rope workout](/blog/jump-rope-workout-for-beginners-a-15-minute-routine) uses the same short work-and-rest intervals.
 
 Want this with a built-in timer instead of watching the clock? Find a reel or video of a beginner HIIT workout on Instagram, TikTok, YouTube or Facebook, tap Share and choose **Fitsaver** (or paste the link into the app). Fitsaver analyzes the video, finds each exercise and builds a step-by-step routine. Then set it as a round-based workout, edit the work and rest times to match the card above, and the rep counter and rest timer keep you on pace.
 
