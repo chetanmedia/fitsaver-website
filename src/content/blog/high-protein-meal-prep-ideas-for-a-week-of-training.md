@@ -128,7 +128,7 @@ Two habits matter more than any single recipe. First, prep enough for the traini
 
 Meal prep works best when it follows your training plan. If you know which days are heavy lifting days, which are cardio days and which are rest days, you know which meals need to be ready and when. Most adults are encouraged to get at least [150 minutes of moderate-intensity activity a week plus muscle-strengthening work on two or more days](https://www.cdc.gov/physical-activity-basics/guidelines/adults.html), according to the CDC. A plan with three to four strength days fits that well.
 
-- **Lifting days:** Put your biggest meals around your session, for example a rice bowl a few hours before and a protein-rich dinner after.
+- **Lifting days:** Put your biggest meals around your session, for example a rice bowl a few hours before and a protein-rich dinner after. Our guide to [simple post-workout meals](/blog/what-to-eat-after-a-workout-simple-post-workout-meals) covers how much protein and carbs to put on that plate.
 - **Cardio or conditioning days:** Lighter lunches, with a carb source if the session is long.
 - **Rest days:** Keep protein steady and use the day to do a quick midweek prep.
 

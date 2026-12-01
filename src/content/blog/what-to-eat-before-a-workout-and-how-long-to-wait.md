@@ -81,7 +81,7 @@ For long runs, rides or long training sessions, Mayo Clinic says a carb-rich sna
 
 ## What to eat after a workout
 
-After training, aim for a meal with carbohydrates and protein within about two hours. That helps muscles recover and refills the glycogen you used. If your next meal is more than two hours away, have a snack. Good options:
+After training, aim for a meal with carbohydrates and protein within about two hours. That helps muscles recover and refills the glycogen you used. If your next meal is more than two hours away, have a snack. (For portions and more meal ideas, see our full guide on [what to eat after a workout](/blog/what-to-eat-after-a-workout-simple-post-workout-meals).) Good options:
 
 - Yogurt and fruit.
 - A peanut butter sandwich.
