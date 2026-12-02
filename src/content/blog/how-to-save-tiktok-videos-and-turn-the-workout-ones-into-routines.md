@@ -1,5 +1,5 @@
 ---
-title: "How to Save TikTok Videos (and Turn the Workout Ones Into Routines)"
+title: "How to Save TikTok Videos and Turn Workouts Into Routines"
 slug: "how-to-save-tiktok-videos-and-turn-the-workout-ones-into-routines"
 date: "2026-11-15T00:00:00.000Z"
 description: "How to save TikTok videos to Favorites or your camera roll, save your own without posting, and turn saved workout videos into routines you’ll actually use."
