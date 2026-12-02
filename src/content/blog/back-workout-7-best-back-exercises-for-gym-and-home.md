@@ -138,7 +138,7 @@ Want this with weight logs and rest timers instead of a screenshot? Find a reel 
 - **Only doing pulldowns.** You need rows for thickness and mid-back strength too.
 - **Pulling with your arms.** If your biceps burn before your back, focus on driving the elbows.
 - **Rounding on bent-over rows.** Keep the spine neutral and use a weight you can control.
-- **Skipping rear delts and lower traps.** Small moves like I-Y-T raises keep your shoulders balanced.
+- **Skipping rear delts and lower traps.** Small moves like I-Y-T raises keep your shoulders balanced. If your shoulders feel stiff before pulling, a few minutes of [shoulder mobility exercises for stiff shoulders](/blog/shoulder-mobility-exercises-8-moves-for-stiff-shoulders) makes a good warm-up.
 - **Never progressing.** Add a rep or a little weight whenever you hit the top of your rep range.
 
 ## Frequently asked questions

@@ -95,7 +95,7 @@ HSS physical therapists suggest holding hip flexor stretches for about 30 second
 A practical approach for most people:
 
 - **Daily:** a short routine of 10 to 12 minutes, or a few stretches spread through the day.
-- **Before workouts:** the active drills (90/90 switches, world’s greatest stretch, bridges) as part of your warm-up.
+- **Before workouts:** the active drills (90/90 switches, world’s greatest stretch, bridges) as part of your warm-up. On upper body days, swap in these [shoulder mobility exercises](/blog/shoulder-mobility-exercises-8-moves-for-stiff-shoulders) instead.
 - **After workouts or in the evening:** the longer holds (couch stretch, pigeon, butterfly).
 
 Consistency matters more than intensity. Stretch to mild tension, never sharp pain. Cleveland Clinic advises seeing a healthcare provider or physical therapist if pain lasts more than a few hours or gets in the way of daily activities.
