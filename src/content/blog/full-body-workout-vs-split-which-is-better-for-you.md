@@ -13,7 +13,7 @@ Want the plan built for you? The free [workout split builder](/tools/workout-spl
 
 ## What is a full body workout?
 
-A full body workout hits your legs, your push muscles (chest, shoulders and triceps), your pull muscles (back and biceps) and your core in one session. Most full body plans run two to four days a week with at least one rest day between sessions. Each workout usually has five to seven exercises built around big compound lifts like squats, presses, rows and hinges.
+A full body workout hits your legs, your push muscles (chest, shoulders and triceps), your pull muscles (back and biceps) and your core in one session. Most full body plans run two to four days a week with at least one rest day between sessions. Each workout usually has five to seven exercises built around big compound lifts like squats, presses, rows and hinges. If you train with free weights, our [45-minute full body dumbbell workout](/blog/full-body-dumbbell-workout-a-45-minute-routine) is a ready-made example.
 
 ![Woman doing a dumbbell goblet squat in a bright gym, a core move in many full body workouts](https://framerusercontent.com/images/DE2jpKZ2XHBWKLGJK3gEthDxJoE.jpg)
 

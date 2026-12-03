@@ -22,7 +22,7 @@ That makes bands a genuine option, not just a backup. They’re especially usefu
 
 ### How bands feel different from weights
 
-A dumbbell weighs the same at every point of a lift. A band gets harder the more you stretch it. That means the end of each rep, where you’re usually strongest, is where the band pushes back most. It also means setup matters: standing farther from the anchor or using a shorter band adds tension.
+A dumbbell weighs the same at every point of a lift. A band gets harder the more you stretch it. That means the end of each rep, where you’re usually strongest, is where the band pushes back most. It also means setup matters: standing farther from the anchor or using a shorter band adds tension. If you have a pair of dumbbells too, our [full body dumbbell workout](/blog/full-body-dumbbell-workout-a-45-minute-routine) covers the same movement patterns with free weights.
 
 ![Two dumbbells and an orange tube resistance band with handles on a wooden surface](https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2?crop=entropy&cs=srgb&fm=jpg&ixlib=rb-4.1.0&q=80&w=1600&auto=format)
 

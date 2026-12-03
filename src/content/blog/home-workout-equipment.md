@@ -34,7 +34,7 @@ For most people starting out, a compact set of tools covers cardio, strength, an
 
 ### 1. Adjustable Dumbbells
 
-Adjustable dumbbells offer multiple weight options in a single footprint, perfect for limited space. They suit pressing, rowing, lunges, squats, and loaded carries. Look for a durable selector mechanism and smooth transitions between weights.
+Adjustable dumbbells offer multiple weight options in a single footprint, perfect for limited space. They suit pressing, rowing, lunges, squats, and loaded carries. Look for a durable selector mechanism and smooth transitions between weights. Once you have a pair, this [full body dumbbell workout](/blog/full-body-dumbbell-workout-a-45-minute-routine) shows how to train everything with them in one session.
 
 ### 2. Resistance Bands
 
