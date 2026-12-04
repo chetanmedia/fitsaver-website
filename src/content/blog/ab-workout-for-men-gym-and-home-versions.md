@@ -72,7 +72,7 @@ Lie on your back with arms pointing up and knees over hips. Press your lower bac
 
 ### 4. Side plank
 
-Stack or stagger your feet, lift your hips into a straight line and hold. Side planks train the obliques and the side-to-side stability that keeps your torso steady when you carry something in one hand.
+Stack or stagger your feet, lift your hips into a straight line and hold. Side planks train the obliques and the side-to-side stability that keeps your torso steady when you carry something in one hand. For more side-focused moves, see these [oblique exercises for stronger sides](/blog/oblique-exercises-7-moves-for-stronger-sides).
 
 ### 5. Plank shoulder tap
 

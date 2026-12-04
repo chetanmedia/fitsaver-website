@@ -84,7 +84,7 @@ Abs recover like other muscles. Two or three focused sessions a week, with at le
 
 ### Pair it with the rest of your core
 
-Upper ab work is one piece of the puzzle. For a balanced core, add a lower ab move (like reverse crunches or hanging knee raises) and an anti-rotation move (like a side plank or Pallof press). Our [ranked list of the best ab workout exercises](/blog/best-ab-workout-exercises-ranked) covers those in more detail. [Harvard Health](https://www.health.harvard.edu/staying-healthy/want-a-stronger-core-skip-the-sit-ups) also points to planks and other hold-style moves as a back-friendly way to train the whole core.
+Upper ab work is one piece of the puzzle. For a balanced core, add a lower ab move (like reverse crunches or hanging knee raises) and an anti-rotation move (like a side plank or Pallof press). For the sides of your core, our guide to [oblique exercises for stronger sides](/blog/oblique-exercises-7-moves-for-stronger-sides) has a full routine. Our [ranked list of the best ab workout exercises](/blog/best-ab-workout-exercises-ranked) covers those in more detail. [Harvard Health](https://www.health.harvard.edu/staying-healthy/want-a-stronger-core-skip-the-sit-ups) also points to planks and other hold-style moves as a back-friendly way to train the whole core.
 
 ## Upper ab workout routine card
 

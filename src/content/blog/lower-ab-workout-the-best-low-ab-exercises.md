@@ -119,7 +119,7 @@ Want to follow this with rest timers instead of scrolling back to this page betw
 - **Arching the lower back.** If your back lifts off the floor, the range is too big for your current strength. Shorten it or bend your knees.
 - **Using momentum.** Swinging turns a hard ab exercise into an easy hip flexor one. Slow, controlled reps with a pause at the top work better.
 - **Doing endless reps.** Once you can do 20 clean reps, make the exercise harder instead of doing 40.
-- **Skipping the rest of the core.** Lower ab moves are one piece. Planks, side planks and anti-rotation work keep your core balanced.
+- **Skipping the rest of the core.** Lower ab moves are one piece. Planks, side planks and anti-rotation work keep your core balanced; our [oblique exercises guide](/blog/oblique-exercises-7-moves-for-stronger-sides) covers that side work.
 - **Expecting spot reduction.** Ab exercises strengthen the muscle; they don’t burn fat from your belly specifically.
 
 ## Frequently asked questions
