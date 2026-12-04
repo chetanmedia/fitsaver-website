@@ -1,8 +1,8 @@
 ---
-title: "Upper Chest Workout"
+title: "Upper Chest Workout: 6 Best Exercises and Bench Angle"
 slug: "upper-chest-workout"
 date: "2026-11-04T00:00:00.000Z"
-description: "An upper chest workout built on incline presses and flies: the best exercises, the right bench angle, sets and reps, and a full session to fix a flat upper chest."
+description: "An upper chest workout built on incline presses and flies: the 6 best exercises, the right bench angle, sets, reps and a full session for a flat upper chest."
 image: "https://framerusercontent.com/images/3HBmnkqgCtRQJiDLNMijIMPoGjg.jpg"
 imageAlt: "Upper Chest Workout"
 source: "site"

@@ -1,13 +1,27 @@
 ---
-title: "Hotel Gym Workout Plan: Make Small Gyms Work"
+title: "Hotel Workout Plan: 40-Minute Hotel Gym Routine"
 slug: "hotel-gym-workout-plan-make-small-gyms-work"
 date: "2026-11-12T00:00:00.000Z"
-description: "A hotel gym workout plan for small gyms with light dumbbells, a bench and a treadmill: full-body sessions, sets and reps, and swaps for any equipment you find."
+description: "A hotel workout plan for small hotel gyms: a 40-minute full-body dumbbell routine with sets, reps and rest, a 20-minute version, and swaps for any equipment."
 image: "https://framerusercontent.com/images/27PiDFfSrHboVWwjIpXAkPwYK3A.jpg"
-imageAlt: "Hotel Gym Workout Plan: Make Small Gyms Work"
+imageAlt: "Small hotel gym set up for a 40-minute hotel workout"
 source: "site"
 ---
+The best hotel workout is a 40-minute full-body dumbbell session: goblet squats, rows, Romanian deadlifts and presses done as supersets, then a 5-minute cardio finisher. It works in almost any hotel gym with a dumbbell rack and a bench, and if there is no gym at all, a [20-minute hotel room workout](/blog/hotel-room-workout-a-20-minute-no-equipment-routine) covers the same muscles with no equipment.
+
 A hotel gym workout rarely looks like the session you had planned. You get two treadmills, a dumbbell rack that tops out at 50 pounds, an adjustable bench if you’re lucky, and maybe a cable machine with a sticky pin. The good news: that’s enough. With the right hotel gym workout plan, a small room can deliver a full-body session that keeps your strength and your routine intact until you’re home. This guide shows you how to size up the gym in two minutes, which exercises to swap in, and a ready-to-run routine that takes 35 to 45 minutes.
+
+## Which hotel workout fits the gym you found?
+
+Check what the hotel actually has, then pick the matching session.
+
+| What the hotel has | Hotel workout to do | Time |
+|---|---|---|
+| Dumbbell rack and a bench | The 40-minute full-body plan below | 35 to 45 min |
+| Light dumbbells only (25 lb or less) | The same plan with single-leg and single-arm moves and slow 3-second lowering | 35 to 45 min |
+| Cardio machines only | 5 rounds of 30 seconds hard, 30 seconds easy, then squats, lunges, push-ups and planks as a circuit | 25 to 30 min |
+| No gym, or it is closed | The [20-minute hotel room workout](/blog/hotel-room-workout-a-20-minute-no-equipment-routine) | 20 min |
+| Only 20 minutes free | Two rounds of the A and B supersets, then a plank | 20 min |
 
 ## Why a hotel gym workout plan beats winging it
 
@@ -113,6 +127,10 @@ Look at your meetings, flights or sightseeing first, then put the workout into a
 Jet lag, long dinners and poor sleep add up. Dropping one set from each exercise is a smart trade when you’re tired. A shorter session you finish beats a long one you skip.
 
 ## Frequently asked questions
+
+### How do I get a good workout at a hotel gym?
+
+Walk in with a plan, check the heaviest dumbbells and whether there is a bench, then run full-body supersets with fixed rest periods. Pairing a lower-body move with an upper-body move, such as goblet squats with one-arm rows, gets a complete session done in about 40 minutes in one corner of the gym.
 
 ### What is the best hotel gym workout if I only have 20 minutes?
 

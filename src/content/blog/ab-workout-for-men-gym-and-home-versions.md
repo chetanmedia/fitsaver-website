@@ -2,7 +2,7 @@
 title: "Ab Workout for Men: Gym and Home Versions"
 slug: "ab-workout-for-men-gym-and-home-versions"
 date: "2026-11-02T00:00:00.000Z"
-description: "An ab workout for men with a gym version and a no-equipment home version: 6 moves, sets, reps and rest, plus how to progress so your core keeps getting stronger."
+description: "An ab workout for men with a gym version and a no-equipment home version: 6 moves, sets, reps and rest, plus how to progress as your core gets stronger."
 image: "https://framerusercontent.com/images/vxWvl0KitU1rJoOqU5XA8jMOE0.jpg"
 imageAlt: "Ab Workout for Men: Gym and Home Versions"
 source: "site"

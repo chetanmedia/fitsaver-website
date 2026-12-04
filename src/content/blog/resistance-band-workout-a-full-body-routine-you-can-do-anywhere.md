@@ -138,7 +138,7 @@ Do 3 rounds. It takes about 30 minutes including a short warm-up.
 7. **Banded lateral walk:** 3 sets of 12 steps each way, 30 seconds rest
 8. **Pallof press:** 3 sets of 10 reps per side, 30 seconds rest
 
-On the road? Bands pair perfectly with our [hotel room workout](/blog/hotel-room-workout-a-20-minute-no-equipment-routine). Building a home setup? See our guide to [home workout equipment](/blog/home-workout-equipment).
+On the road? Bands pair perfectly with our [hotel room workout](/blog/hotel-room-workout-a-20-minute-no-equipment-routine), and if your hotel has a small gym, our [hotel workout plan for small hotel gyms](/blog/hotel-gym-workout-plan-make-small-gyms-work) turns a dumbbell rack and a bench into a 40-minute session. Building a home setup? See our guide to [home workout equipment](/blog/home-workout-equipment).
 
 Want this with timers and weight logs? Find a reel or video of a resistance band workout on Instagram, TikTok, YouTube or Facebook, tap Share and choose **Fitsaver** (or paste the link into the app). Fitsaver analyzes the video and builds a step-by-step routine with each exercise. Edit the sets, reps and rest to match the card above, note which band you used in each exercise’s notes, and the rest timer handles the pacing.
 
