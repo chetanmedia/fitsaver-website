@@ -75,7 +75,7 @@ Hold a light kettlebell by the horns, a dumbbell, or even a heavy book at chest 
 
 Hold a light resistance band at shoulder height with straight arms. Pull it apart until it touches your chest, squeezing your shoulder blades together, then return slowly.
 
-- **Targets:** rear shoulders and upper back, which balance out pressing.
+- **Targets:** rear shoulders and upper back, which balance out pressing. Once your range feels better, build strength through it with a [shoulder workout built on the 7 best shoulder exercises](/blog/shoulder-workout-7-best-shoulder-exercises-for-gym-and-home).
 - **Make it harder:** use a stiffer band or pause for two seconds at the end.
 
 ### 7. Sleeper stretch

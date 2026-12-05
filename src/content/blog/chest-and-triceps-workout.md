@@ -45,7 +45,7 @@ Your triceps have three heads, and the long head crosses the shoulder. That’s 
 
 ### 4. Dips
 
-Dips train chest and triceps together. Stay more upright to bias the triceps, or lean forward slightly to bring in more chest. Lower until your upper arms are about parallel to the floor, and skip deep dips if they bother your shoulders. If bodyweight dips are too hard, use an assisted dip machine or bench dips.
+Dips train chest and triceps together. Stay more upright to bias the triceps, or lean forward slightly to bring in more chest. Lower until your upper arms are about parallel to the floor, and skip deep dips if they bother your shoulders. Strong, balanced shoulders help here too, so consider a dedicated [shoulder workout for front, side and rear delts](/blog/shoulder-workout-7-best-shoulder-exercises-for-gym-and-home) on another day. If bodyweight dips are too hard, use an assisted dip machine or bench dips.
 
 ### 5. Cable triceps pushdown
 

@@ -19,7 +19,7 @@ Steeper is not better. A [2020 study on five bench inclinations](https://pmc.ncb
 
 - **Low incline (15° to 30°):** the best balance of upper chest work and pressing strength.
 - **Moderate incline (around 45°):** still useful, but your shoulders start to take over.
-- **Steep incline (60° and up):** closer to an overhead press. Save it for shoulder day.
+- **Steep incline (60° and up):** closer to an overhead press. Save it for shoulder day, and see our [shoulder workout with the 7 best shoulder exercises](/blog/shoulder-workout-7-best-shoulder-exercises-for-gym-and-home) for what else belongs there.
 
 ## The 6 best upper chest exercises
 
