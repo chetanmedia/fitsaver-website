@@ -13,7 +13,7 @@ A good glute workout does three things: it trains your hips through extension (d
 
 Your glutes are three muscles, and each one has a slightly different job. The gluteus maximus is the big one: it extends your hip, which is the movement of standing up from a squat, climbing a step or pushing your hips forward at the top of a bridge. The gluteus medius and gluteus minimus sit higher and to the side. They move your leg out to the side and keep your pelvis level when you stand on one leg.
 
-That’s why the best glute workout isn’t just squats. Squats train the glutes well, but a complete plan covers:
+That’s why the best glute workout isn’t just squats. Squats train the glutes well (and our [leg day workout with the 7 best leg exercises](/blog/leg-day-workout-7-best-leg-exercises-for-gym-and-home) covers them alongside quads, hamstrings and calves), but a complete plan covers:
 
 - **Hip extension:** hip thrusts, glute bridges and Romanian deadlifts.
 - **Single-leg strength:** step-ups, lunges and split squats, which also challenge the side glutes to keep you balanced.

@@ -11,7 +11,7 @@ A good beginner gym workout plan is simpler than most people expect: three full-
 
 ## Why a full-body plan works best for beginners
 
-When you’re new, every muscle responds to almost any sensible training, so you don’t need a “chest day” and a “leg day” yet. A full-body plan hits each major muscle group two or three times a week instead of once, which means more practice on each lift and faster progress in the movements you’ll use for years.
+When you’re new, every muscle responds to almost any sensible training, so you don’t need a “chest day” and a “leg day” yet (when you’re ready for one, this [leg day workout for gym and home](/blog/leg-day-workout-7-best-leg-exercises-for-gym-and-home) is a good next step). A full-body plan hits each major muscle group two or three times a week instead of once, which means more practice on each lift and faster progress in the movements you’ll use for years.
 
 It also lines up with the public health guidelines. The [CDC’s adult activity guidelines](https://www.cdc.gov/physical-activity-basics/guidelines/adults.html) recommend muscle-strengthening activity on at least 2 days a week that works all the major muscle groups: legs, hips, back, abdomen, chest, shoulders and arms. Three full-body sessions covers that with room to spare, and if life gets in the way and you only make two, you still hit the target.
 

@@ -18,7 +18,7 @@ It’s a common problem. [Cleveland Clinic notes](https://health.clevelandclinic
 ### Signs your hips need mobility work
 
 - The front of your hip feels tight or achy after sitting.
-- You can’t squat deep without your heels lifting or your back rounding.
+- You can’t squat deep without your heels lifting or your back rounding, which makes a heavy [leg day workout](/blog/leg-day-workout-7-best-leg-exercises-for-gym-and-home) harder than it needs to be.
 - Your stride feels short when you walk or run.
 - Sitting cross-legged or getting up from the floor feels harder than it should.
 
