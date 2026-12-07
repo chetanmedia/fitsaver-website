@@ -94,7 +94,7 @@ A sensible plan for your first two weeks:
 - **Moves:** mostly basic bounce and boxer skip. Add one new move each week.
 - **Rule for trips:** a trip is not a failed set. Reset, take a breath and start again until the timer runs out.
 
-If your calves are very sore the next day, take an extra rest day before your next session. Light walking and a little calf and ankle mobility help. Our guide to [rest days and how many you need](/blog/rest-days-what-to-do-and-how-many-you-need) explains how to recover between harder sessions.
+If your calves are very sore the next day, take an extra rest day before your next session. On those days, a [25-minute low impact cardio routine](/blog/low-impact-cardio-workout-a-25-minute-no-jump-routine) still gets your heart rate up with no jumping at all. Light walking and a little calf and ankle mobility help. Our guide to [rest days and how many you need](/blog/rest-days-what-to-do-and-how-many-you-need) explains how to recover between harder sessions.
 
 A jump rope workout counts toward your weekly cardio. The [CDC recommends](https://www.cdc.gov/physical-activity-basics/guidelines/adults.html) that adults get at least 150 minutes of moderate activity or 75 minutes of vigorous activity each week, plus muscle-strengthening activities on two or more days. Skipping is vigorous for most people, so a few short sessions a week make a real dent in that target.
 

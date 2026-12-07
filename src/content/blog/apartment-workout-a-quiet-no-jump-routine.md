@@ -13,7 +13,7 @@ A good apartment workout has one extra rule that a gym session doesn’t: the pe
 
 Most workout noise in an apartment isn’t the sound you hear. It’s impact noise: the thud that travels through the floor structure and comes out of your neighbor’s ceiling. Music and voices travel through the air and fade fast. A heel strike or a landing travels through the building itself, and it carries.
 
-That gives you a simple test for any exercise: **does your body ever leave the floor, or does anything land on it?** If the answer is no, the move is apartment-friendly. If the answer is yes, swap it for a slower version.
+That gives you a simple test for any exercise: **does your body ever leave the floor, or does anything land on it?** If the answer is no, the move is apartment-friendly. If the answer is yes, swap it for a slower version. Want a quiet session that is more about your heart rate than your muscles? Try this [no-jump low impact cardio workout](/blog/low-impact-cardio-workout-a-25-minute-no-jump-routine).
 
 Three habits take care of most of the remaining noise:
 

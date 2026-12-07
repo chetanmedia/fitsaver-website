@@ -105,7 +105,7 @@ After the last interval, walk around for a couple of minutes until your breathin
 
 ## How often should beginners do HIIT?
 
-Two or three HIIT sessions a week, on non-consecutive days, is plenty when you’re starting out. Intervals are demanding, and your body adapts during the rest days between them. The [CDC recommends](https://www.cdc.gov/physical-activity-basics/guidelines/adults.html) that adults get 150 minutes of moderate activity or 75 minutes of vigorous activity each week, plus muscle-strengthening work on two or more days. A few HIIT sessions can make up a solid share of that, alongside walking and strength training.
+Two or three HIIT sessions a week, on non-consecutive days, is plenty when you’re starting out. On the days in between, a [low impact cardio workout with no jumping](/blog/low-impact-cardio-workout-a-25-minute-no-jump-routine) keeps you moving without adding more pounding. Intervals are demanding, and your body adapts during the rest days between them. The [CDC recommends](https://www.cdc.gov/physical-activity-basics/guidelines/adults.html) that adults get 150 minutes of moderate activity or 75 minutes of vigorous activity each week, plus muscle-strengthening work on two or more days. A few HIIT sessions can make up a solid share of that, alongside walking and strength training.
 
 ### How to progress
 
