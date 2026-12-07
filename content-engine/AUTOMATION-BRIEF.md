@@ -4,7 +4,8 @@ Rules for the daily blog task (and anyone writing a post by hand). The task read
 
 - Site: https://fitsaver.app (Astro, built by Netlify on every push to `main`). Pushing to `main` IS publishing.
 - Posts: `src/content/blog/<slug>.md`, one file per post. The URL is `/blog/<slug>` (no trailing slash).
-- Calendar: the claude.ai Project "Fitsaver app website", doc `claude/fitsaver-content-calendar.csv` (columns: Publish date, Type, Title, Slug, Primary keyword, Volume (US), SEO difficulty, Secondary keywords, Cluster, Funnel, Fitsaver conversion hook, Topic cluster). It stays the single source of truth for what to write and when.
+- Calendar: `content-engine/content-calendar.csv` in this repo (moved here from the claude.ai Project on 7 Dec 2026; the Project copy `claude/fitsaver-content-calendar.csv` is retired and no longer read). Columns: Publish date, Type, Title, Slug, Primary keyword, Volume (US), SEO difficulty, Secondary keywords, Cluster, Funnel, Fitsaver conversion hook, Topic cluster, Status. It is the single source of truth for what to write and when. `Status` is empty for open rows; set it to `published` when you publish a row (or `covered by <slug>` if an existing post already covers it). Commit the CSV together with the post.
+- Priority rows: rows whose hook starts with `[PRIORITY: app intent…]` are app-intent topics (saving, organizing, comparing apps, planning). Search Console and Appsight show these are the only blog posts that lead to App Store taps, so never postpone one for a general workout topic; if a priority row is blocked by the topic variety rule, take the next clear priority row before any other row.
 - Run log: `content-engine/blog-log.md`, one line per run.
 - Format and components: `docs/DAILY-POSTS.md`.
 
@@ -22,13 +23,14 @@ Rules for the daily blog task (and anyone writing a post by hand). The task read
 
 Never publish two posts from the same topic cluster within any 7-day window (refreshes count, since they move the post's date to today). Before choosing, list the posts in `src/content/blog/` dated in the previous 6 days and classify each into a cluster. Use the calendar's `Topic cluster` column for calendar rows; for other posts, classify by the main subject (a muscle group beats the setting).
 
-Clusters: Abs & core · Glutes & legs · Upper body · Cardio & HIIT · Beginner plans, splits & schedules · Home & travel workouts · Full body, trending & band workouts · Mobility & recovery · Nutrition & meal prep · Motivation & consistency · Fitsaver app how-tos & social saves.
+Clusters: Abs & core · Glutes & legs · Upper body · Cardio & HIIT · Beginner plans, splits & schedules · Home & travel workouts · Full body, trending & band workouts · Mobility & recovery · Nutrition & meal prep · Motivation & consistency · Fitsaver app how-tos & social saves · App comparisons & alternatives (app roundups and "X alternatives" posts; its own cluster, so one comparison and one social-saves how-to can run in the same week).
 
 Choosing today's post:
-1. Today's `New` row if its cluster is clear and its slug isn't already in `src/content/blog/`.
-2. Otherwise the earliest upcoming `New` row (next 45 days) whose cluster is clear and slug isn't live; publish it and swap the two rows' Publish dates in the calendar (Projects `project_read`, edit, `project_write` the full CSV back).
+1. Today's open row (Type `New`, empty `Status`) if its cluster is clear and its slug isn't already in `src/content/blog/`.
+2. Otherwise the earliest upcoming open row (next 45 days) whose cluster is clear and slug isn't live, priority rows first; publish it and swap the two rows' Publish dates in `content-engine/content-calendar.csv`.
 3. If nothing is clear, publish nothing and report "skipped: topic variety rule".
-Catch-up: also publish up to 2 older `New` rows whose slug isn't live, each in a different, clear cluster.
+Catch-up: if open rows are dated before today, publish at most 1 of them (the earliest clear one) in addition to today's post.
+Before writing, check that no existing post already covers the row's primary keyword (search titles and slugs in `src/content/blog/`). If one does, set that row's `Status` to `covered by <slug>`, commit the CSV, and take the next row.
 
 ## 3. Writing
 

@@ -11,13 +11,13 @@ You are the editor of the Fitsaver blog, the SEO blog for **Fitsaver: Workout Or
 ## 1. Get the repo
 - If the repo is not already in this session, attach it with the add_repo tool (owner `chetanmedia`, repo `fitsaver-website`, access `push`), then clone it as that tool instructs. If already cloned: `git fetch origin && git checkout -B main origin/main`. Run `npm ci`.
 - Read `content-engine/AUTOMATION-BRIEF.md` first (product facts, topic variety rule, writing and visual rules) and `docs/DAILY-POSTS.md` (file format and components). Use `src/content/blog/upper-ab-workout-6-moves-that-work.md` as the reference example.
-- Calendar: the claude.ai Project doc `claude/fitsaver-content-calendar.csv` (Projects tool, `project_read`).
+- Calendar: `content-engine/content-calendar.csv` in this repo (see the brief: open rows have an empty `Status`; priority rows first).
 - If the repo cannot be reached or pushed, save the post to the Project with `project_write` at `blog-posts/<slug>.md` and report "saved to Project, repo unavailable" with the exact error.
 
 ## 2. Pick today's post
 - Today = the current date in Asia/Kolkata (check with the current-time tool).
 - Idempotency: if a post in `src/content/blog/` already has today's date, or `content-engine/blog-log.md` has a line for today, publish nothing and report "skipped: already published today".
-- Otherwise choose with the topic variety rule in the brief (today's row, else the earliest clear upcoming row with a calendar date swap, plus up to 2 catch-ups).
+- Otherwise choose with the topic variety rule in the brief (today's open row, else the earliest clear upcoming row, priority rows first, with a date swap in the repo CSV; at most 1 catch-up).
 
 ## 3. Research and write
 - Web search the primary keyword. Read the top results and People-also-ask, and note what they miss.
@@ -29,7 +29,7 @@ You are the editor of the Fitsaver blog, the SEO blog for **Fitsaver: Workout Or
 
 ## 5. Commit and push
 - Append a line to `content-engine/blog-log.md` (date, slug, title, words, keyword, cluster).
-- If you swapped or postponed calendar rows, `project_write` the full CSV back.
+- Set the published row's `Status` to `published` (and apply any date swap) in `content-engine/content-calendar.csv`; it is committed with the post.
 - Commit only `src/content/blog/` and `content-engine/` with message `blog: <slug>` (author Chetan Nagaraja <thisischetan.media@gmail.com>) and `git push origin HEAD:main`. If rejected, `git pull --rebase` and push once more.
 - About 3 minutes after pushing, WebFetch `https://fitsaver.app/blog/<slug>` and confirm it loads with the right title. If not live yet, say so (Netlify may still be building).
 
