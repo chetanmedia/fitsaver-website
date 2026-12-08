@@ -44,7 +44,7 @@ The following workflow converts scattered clips into a functioning library and w
 
 First, consolidate every workout clip into one accessible location. Options include cloud storage (Google Drive, Dropbox), a dedicated app, or a local folder that syncs with a cloud service.
 
-- **Social media saves:** Use tools that preserve the original video and caption. For Instagram Reels and TikTok, either use the platform’s save features or a dedicated downloader. Some apps, like Fitsaver App, convert saved Instagram/TikTok workouts directly into actionable routine entries, extracting key details when available.
+- **Social media saves:** Use tools that preserve the original video and caption. For Instagram Reels and TikTok, either use the platform’s save features or a dedicated downloader. If you rely on Instagram’s Saved folder, our guide on [how to organize saved Instagram posts and collections](/blog/how-to-organize-saved-instagram-posts-and-collections) shows how to sort it into collections first. Some apps, like Fitsaver App, convert saved Instagram/TikTok workouts directly into actionable routine entries, extracting key details when available.
 - **Personal recordings:** Export workout clips from the phone’s camera app into the master folder immediately after recording.
 
 ### 2. Standardize Names and Add Metadata

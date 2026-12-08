@@ -14,7 +14,7 @@ frustrations of can't find workouts quickly ini saved folders strike at the wors
 Fitness content on Instagram and TikTok is compact, compelling, and addictive. People save hundreds of short videos — rep schemes, mobility flows, 5-minute burners — and expect to find them later. Several factors turn those saved lists into chaos:
 
 - **Lack of structure:** Social platforms encourage impulse saves without categories or meaningful labels.
-- **One-size-fits-all saved folder:** A single “Saved” collection becomes a dumping ground for every fitness idea, recipe, or meme.
+- **One-size-fits-all saved folder:** A single “Saved” collection becomes a dumping ground for every fitness idea, recipe, or meme. Our guide on [how to organize saved Instagram posts and collections](/blog/how-to-organize-saved-instagram-posts-and-collections) shows how to split it into folders you will actually use.
 - **Inconsistent naming:** Captions and creator tags vary wildly; saved items rarely include user-added context.
 - **Platform limitations:** Instagram and TikTok aren’t designed as workout libraries — their search and organizational tools are minimal.
 - **Sheer volume:** With dozens or hundreds of saved posts, even small friction in search becomes a big problem.

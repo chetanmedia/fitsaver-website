@@ -27,7 +27,7 @@ Collections are folders inside Saved. They are the closest thing Instagram has t
 
 - Right after you save a reel, Instagram usually shows a small prompt to add it to a collection. Tap it and pick an existing collection or create a new one.
 - Name collections by how you will use them, not by creator. “Leg day”, “Core finishers” and “Hotel room” are more useful than a list of account names.
-- You can move a saved reel into a collection later from the Saved screen.
+- You can move a saved reel into a collection later from the Saved screen. Our step-by-step guide on [how to organize saved Instagram posts and collections](/blog/how-to-organize-saved-instagram-posts-and-collections) covers naming, cleanup and missing collections.
 
 ### 3. How to save Instagram reels to your camera roll
 
