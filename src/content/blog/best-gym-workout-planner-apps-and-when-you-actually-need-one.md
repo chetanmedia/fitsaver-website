@@ -145,7 +145,7 @@ Prefer to follow along with a video? Find a reel or video of a full body gym wor
 
 ## Where Fitsaver fits
 
-Fitsaver is a video-first organizer. It’s built for people who find their workouts on social media and want them to work like a real plan. You import videos from Instagram, TikTok, YouTube or Facebook, and each one becomes a routine you can edit, time and log. You can also paste plain workout text or build a routine by hand.
+Fitsaver is a video-first organizer. It’s built for people who find their workouts on social media and want them to work like a real plan. You import videos from Instagram, TikTok, YouTube or Facebook, and each one becomes a routine you can edit, time and log. You can also paste plain workout text or build a routine by hand. The same approach works outside the gym too, for example if you want to [compare wall Pilates apps or build your own wall Pilates routine from free videos](/blog/best-wall-pilates-apps-plus-a-free-way-to-build-your-own).
 
 - **Plan the week:** Programs let you add a workout to a day and see what you completed or skipped.
 - **Run the session:** Set-based or round-based workouts with a rep counter and rest timer.

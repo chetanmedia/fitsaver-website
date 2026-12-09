@@ -53,7 +53,7 @@ A rest day does not mean lying on the couch, though that is allowed. There are t
 
 **Passive rest** is a full day off from structured exercise. Normal daily movement, good meals and a solid night of sleep. Use it after your hardest sessions, when you are sick or injured, or when you are simply worn out.
 
-**Active recovery** is light movement that keeps you loose without adding training stress. [Cleveland Clinic describes active recovery](https://health.clevelandclinic.org/active-recovery) as low-intensity activity that pares back from what you usually do while you keep moving in a way that feels comfortable. It lists walking, stretching, yoga, foam rolling, Pilates, cycling and swimming as good options, and notes benefits like less soreness, better circulation and reduced stiffness.
+**Active recovery** is light movement that keeps you loose without adding training stress. [Cleveland Clinic describes active recovery](https://health.clevelandclinic.org/active-recovery) as low-intensity activity that pares back from what you usually do while you keep moving in a way that feels comfortable. It lists walking, stretching, yoga, foam rolling, Pilates, cycling and swimming as good options, and notes benefits like less soreness, better circulation and reduced stiffness. If gentle Pilates appeals to you, our guide to [wall Pilates apps and a beginner wall routine](/blog/best-wall-pilates-apps-plus-a-free-way-to-build-your-own) is an easy place to start.
 
 ![Woman stretching her hamstrings on a yoga mat in a bright living room](https://images.unsplash.com/photo-1758599879024-7379d769f664?crop=entropy&cs=srgb&fm=jpg&ixlib=rb-4.1.0&w=1600&q=80&auto=format)
 

@@ -102,7 +102,7 @@ Start in a high plank. Draw one knee toward your chest, place that foot back dow
 
 ## How to make a no-jump workout harder
 
-The common worry with quiet workouts is that they get too easy. They only do if you keep doing the same thing. Instead of adding jumps, add one of these:
+The common worry with quiet workouts is that they get too easy. They only do if you keep doing the same thing. Instead of adding jumps, add one of these (or try a quiet style like wall Pilates, covered in our guide to [the best wall Pilates apps and a 20-minute wall routine](/blog/best-wall-pilates-apps-plus-a-free-way-to-build-your-own)):
 
 ### Slow it down
 
