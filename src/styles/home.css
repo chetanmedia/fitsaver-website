@@ -78,7 +78,7 @@
   box-shadow: inset 0 0 0 1px rgba(255,255,255,.1), 0 1em 2em rgba(0,0,0,.5);
   transform: translateY(-150%);
 }
-.notif__icon { flex: none; width: 2.6em; height: 2.6em; border-radius: 0.7em; display: grid; place-items: center; background: var(--lime); color: #000; }
+.notif__icon { flex: none; width: 2.6em; height: 2.6em; border-radius: 0.7em; display: grid; place-items: center; background: var(--icon-grad); color: #0b0b0a; }
 .notif__txt { display: grid; gap: 0.1em; font-size: 0.82em; line-height: 1.25; }
 .notif__txt b { font-weight: 700; }
 .notif__txt b::before { content: "✓ "; color: var(--rep); }
@@ -276,7 +276,7 @@
 .tile > i, .tile > b { width: 4.2em; height: 4.2em; border-radius: 1.05em; display: grid; place-items: center; }
 .tile > i { background: var(--c); -webkit-mask: none; mask: none; position: relative; }
 .tile > i::before { content: ""; position: absolute; inset: 24%; background: #fff; -webkit-mask: var(--i) center / contain no-repeat; mask: var(--i) center / contain no-repeat; }
-.tile--fs > b { background: var(--lime); color: #000; }
+.tile--fs > b { background: var(--icon-grad); color: #0b0b0a; }
 .tile--fs > b svg { width: 62%; height: 62%; }
 .tile small { color: rgba(255,255,255,.88); }
 .hs-ios__acts { display: flex; justify-content: space-between; padding-top: 0.6em; border-top: 1px solid rgba(255,255,255,.1); }
@@ -286,11 +286,11 @@
 .hs-ios__acts small { font-size: 0.56em; color: rgba(255,255,255,.75); white-space: nowrap; }
 
 /* app launch */
-.hs-splash { position: absolute; inset: 0; z-index: 20; background: var(--lime); color: #000; display: grid; place-items: center; opacity: 0; visibility: hidden; transform-origin: 50% 50%; }
+.hs-splash { position: absolute; inset: 0; z-index: 20; background: var(--icon-grad); color: #0b0b0a; display: grid; place-items: center; opacity: 0; visibility: hidden; transform-origin: 50% 50%; }
 .hs-splash__logo svg { width: 5em; height: 5em; }
 .hs-launch { background: #000; display: grid; place-items: center; align-content: center; gap: 2.2em; z-index: 19; }
 .hs-launch__word { display: inline-flex; align-items: center; gap: 0.45em; font-weight: 700; font-size: 1.2em; }
-.mini-mark { width: 1.5em; height: 1.5em; border-radius: 0.35em; background: var(--lime); color: #000; display: grid; place-items: center; }
+.mini-mark { width: 1.5em; height: 1.5em; border-radius: 0.35em; background: var(--icon-grad); color: #0b0b0a; display: grid; place-items: center; }
 .dots { display: inline-flex; gap: 0.3em; }
 .dots i { width: 0.4em; height: 0.4em; border-radius: 50%; background: #444; animation: dot 1s infinite; }
 .dots i:nth-child(2) { animation-delay: 0.15s; } .dots i:nth-child(3) { animation-delay: 0.3s; }
@@ -946,3 +946,20 @@
   .chap .fly-bg { --fx: 0px !important; }
   .chap .bg-days { inset: 10% 0.5rem 30%; }
 }
+
+/* ------------------------------------------------------------ inside the app (store screenshots) */
+.shots { padding: clamp(4rem, 9vw, 8rem) 0 clamp(2rem, 5vw, 4rem); overflow: hidden; }
+.shots__head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.5rem 2rem; margin-bottom: clamp(1.5rem, 3vw, 2.5rem); }
+.shots__head h2 { margin: 0; font-size: var(--step-4); line-height: 1; letter-spacing: -0.04em; font-weight: 700; }
+.shots__head p { margin: 0; color: var(--smoke); }
+.shots__row {
+  --edge: max(var(--gutter, 1.25rem), calc((100vw - var(--max, 1240px)) / 2));
+  list-style: none; margin: 0; padding: 0 var(--edge); scroll-padding-inline: var(--edge);
+  display: grid; grid-auto-flow: column; grid-auto-columns: 300px; gap: clamp(0.8rem, 1.6vw, 1.25rem);
+  overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; cursor: grab;
+}
+.shots__row::-webkit-scrollbar { display: none; }
+.shots__row.is-drag { cursor: grabbing; scroll-snap-type: none; }
+.shots__row li { scroll-snap-align: start; }
+.shots__row img { display: block; width: 100%; height: auto; border-radius: 22px; box-shadow: 0 0 0 1px var(--line); user-select: none; }
+@media (max-width: 700px) { .shots__row { grid-auto-columns: 72vw; } }

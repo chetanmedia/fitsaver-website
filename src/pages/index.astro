@@ -114,6 +114,14 @@ const findItems = [
   { name: "Full-body Mobility Routine", meta: "8 exercises · ~30 min", tags: "full body mobility stretch", src: R[6].src, pos: R[6].pos },
   { name: "Chest Day", meta: "5 exercises · ~40 min", tags: "chest push bench", src: R[4].src, pos: R[4].pos },
 ];
+const appShots = [
+  { file: "01-routines", alt: "FitSaver screen: a TikTok workout turned into a routine with 7 exercises, about 17 minutes" },
+  { file: "02-watch-the-form", alt: "FitSaver screen: each exercise plays its own clip so you can watch the form, with reps and sets counted" },
+  { file: "03-timer", alt: "FitSaver screen: a 20 second rest timer with voice cues and the next exercise up" },
+  { file: "04-share", alt: "FitSaver screen: the share sheet with FitSaver selected to save a workout video" },
+  { file: "05-catalogs", alt: "FitSaver screen: My Catalogs with Chest, Arms, Glutes and Shoulders" },
+  { file: "06-plan", alt: "FitSaver screen: My Programs weekly planner with weight logged for each set" },
+];
 ---
 <Base title={SITE.title} description={SITE.description} path="/" jsonLd={jsonLd}>
   <script is:inline>document.body.dataset.duration = "120";</script>
@@ -762,6 +770,27 @@ const findItems = [
         </Phone>
       </div>
     </div>
+  </section>
+
+  <!-- ============================================================ INSIDE THE APP (real App Store screenshots) -->
+  <section class="shots" id="inside" data-chapter="Inside the app" aria-labelledby="shots-title">
+    <div class="wrap shots__head">
+      <h2 id="shots-title">Inside the app</h2>
+      <p>The real FitSaver screens, straight from the App Store.</p>
+    </div>
+    <ul class="shots__row" data-drag-scroll>
+      {appShots.map((sh) => (
+        <li>
+          <img
+            src={`/images/app/${sh.file}-420.webp`}
+            srcset={`/images/app/${sh.file}-420.webp 420w, /images/app/${sh.file}-840.webp 840w`}
+            sizes="(max-width: 700px) 72vw, 300px"
+            width="420" height="913" loading="lazy" decoding="async" draggable="false"
+            alt={sh.alt}
+          />
+        </li>
+      ))}
+    </ul>
   </section>
 
   <!-- ============================================================ EVERYTHING ELSE -->

@@ -219,7 +219,8 @@ p, h1, h2, h3, h4, h5, h6, figure, blockquote, ul, ol { margin: 0; }
 .site-header.is-scrolled .site-header__glass { opacity: 1; }
 
 .logo { display: inline-flex; align-items: center; gap: 0.6rem; text-decoration: none; position: relative; }
-.logo__mark { width: 34px; height: 34px; border-radius: 10px; background: var(--lime); color: #000; display: grid; place-items: center; }
+:root { --icon-grad: linear-gradient(162deg, #eeff6a 0%, #ddf83a 55%, #c8eb12 100%); }
+.logo__mark { width: 34px; height: 34px; border-radius: 10px; background: var(--icon-grad); color: #0b0b0a; display: grid; place-items: center; }
 .logo__mark svg { width: 24px; height: 24px; }
 .logo__word { font-weight: 700; font-size: 1.3rem; letter-spacing: -0.03em; }
 

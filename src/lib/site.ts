@@ -17,7 +17,7 @@ export const SITE = {
     x: "https://x.com/ChethanFromPM",
   },
   gaId: "G-XYS1LG7L87",
-  ogImage: "/og/fitsaver-og.png",
+  ogImage: "/og/fitsaver-og.jpg",
 };
 
 /** The app's exercise-marker palette: each color marks one exercise on a video timeline. */
