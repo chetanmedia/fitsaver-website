@@ -1,8 +1,8 @@
 ---
-title: "Chest and Triceps Workout"
+title: "Chest and Triceps Workout: 7 Best Exercises, Sets and Reps"
 slug: "chest-and-triceps-workout"
 date: "2026-11-11T00:00:00.000Z"
-description: "A chest and triceps workout for the gym: the best pressing and isolation moves, sets and reps, exercise order and rest times, plus a home version with dumbbells."
+description: "A chest and triceps workout for the gym: the 7 best pressing and triceps moves, sets, reps, exercise order and rest, plus a home version with dumbbells."
 image: "https://framerusercontent.com/images/AVjhdcihzUPBjmFSQClHZhDdgNE.jpg"
 imageAlt: "Chest and Triceps Workout"
 source: "site"

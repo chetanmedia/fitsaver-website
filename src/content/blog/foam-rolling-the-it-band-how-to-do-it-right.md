@@ -2,7 +2,7 @@
 title: "Foam Rolling the IT Band: How to Do It Right"
 slug: "foam-rolling-the-it-band-how-to-do-it-right"
 date: "2026-11-07T00:00:00.000Z"
-description: "Foam rolling the IT band, done right: what it can and can't do, a gentle step-by-step technique, how long to roll, and what to do instead for tight outer thighs."
+description: "Foam rolling the IT band, done right: what it can and can't do, a gentle step-by-step technique, how long to roll, and what to do for tight outer thighs."
 image: "https://framerusercontent.com/images/579PLudSrphM4WBilUhOOIPI70.jpg"
 imageAlt: "Foam Rolling the IT Band: How to Do It Right"
 source: "site"
