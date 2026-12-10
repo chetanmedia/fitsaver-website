@@ -109,7 +109,7 @@ Want to run this with a rest timer instead of a notes app? Find a reel or video 
 
 ## Gym etiquette and busy-gym swaps
 
-New lifters often worry more about the room than the workout. A few habits make it easy:
+New lifters often worry more about the room than the workout (if the nerves feel bigger than that, here’s [a practical plan to overcome gym anxiety](/blog/how-to-overcome-gym-anxiety-a-practical-plan)). A few habits make it easy:
 
 - **Re-rack your weights** and wipe down benches after you use them.
 - **Ask “how many sets do you have left?”** if you need a machine someone is using. Most people are happy to share or let you work in.

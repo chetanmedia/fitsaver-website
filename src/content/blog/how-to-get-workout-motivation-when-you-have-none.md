@@ -105,7 +105,7 @@ Most people don’t lack workout ideas. They have dozens saved across Instagram,
 
 ## Small tricks that make starting easier
 
-These won’t replace a plan, but they shave friction off the first few minutes:
+These won’t replace a plan, but they shave friction off the first few minutes (and if it’s the gym itself that keeps you home, try this [step-by-step plan for getting over gym anxiety](/blog/how-to-overcome-gym-anxiety-a-practical-plan)):
 
 - **Sleep in your workout clothes, or lay them out.** One less step between waking up and moving.
 - **Pick a “starting song.”** Press play and begin your warm-up before the first chorus.

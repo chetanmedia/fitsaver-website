@@ -119,7 +119,7 @@ If you want to move toward a set schedule after this month, our [workout split g
 
 ## Common mistakes that break a new workout habit
 
-Most broken habits fail for the same handful of reasons. Watch for these:
+Most broken habits fail for the same handful of reasons, and feeling nervous at the gym is a common one ([here’s how to overcome gym anxiety](/blog/how-to-overcome-gym-anxiety-a-practical-plan)). Watch for these:
 
 - **Starting too big.** Six hard sessions a week is a plan for a week, not a habit. Start smaller than you think you need to.
 - **Waiting to feel ready.** Use your cue, not your mood, as the signal to begin.
