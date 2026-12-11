@@ -144,7 +144,7 @@ Most people notice they’re stronger within the first two to three weeks, mostl
 
 ### What should I do after the first 4 weeks?
 
-Repeat the four weeks with your new, heavier starting weights, or move to a four-day upper/lower split if you want more volume. Our guide on [building a workout schedule you’ll stick to](/blog/how-to-create-a-workout-schedule-you-will-actually-stick-to) helps you plan the next block.
+Repeat the four weeks with your new, heavier starting weights, or move to a four-day upper/lower split if you want more volume. Our guide on [building a workout schedule you’ll stick to](/blog/how-to-create-a-workout-schedule-you-will-actually-stick-to) helps you plan the next block, and our [personalized workout schedule template](/blog/personalized-workout-schedule-build-your-own-free-template) lets you build a week around your own goal and time.
 
 ## Start your first week
 

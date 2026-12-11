@@ -45,7 +45,7 @@ A split is just how you divide the work across the week. Match it to the number 
 - **4 days:** Upper/lower, done twice. Simple, balanced and forgiving.
 - **5 or 6 days:** Push/pull/legs or a body-part split, with shorter sessions.
 
-If you’re torn, our comparison of [full body workouts vs splits](/blog/full-body-workout-vs-split-which-is-better-for-you) breaks down the trade-offs, and the [workout split guide](/blog/workout-split-guide-how-to-pick-the-right-3-4-5-or-6-day-split) shows full templates for 3, 4, 5 and 6 days.
+If you’re torn, our comparison of [full body workouts vs splits](/blog/full-body-workout-vs-split-which-is-better-for-you) breaks down the trade-offs, and the [workout split guide](/blog/workout-split-guide-how-to-pick-the-right-3-4-5-or-6-day-split) shows full templates for 3, 4, 5 and 6 days. If you’d rather start from a blank page, our [free personalized workout schedule template](/blog/personalized-workout-schedule-build-your-own-free-template) walks you through filling in each day around your goal, time and equipment.
 
 ### Step 4: Give every session a day, a time and a length
 
