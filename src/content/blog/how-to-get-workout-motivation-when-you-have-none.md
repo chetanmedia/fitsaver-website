@@ -76,7 +76,7 @@ Motivation is a feeling, and feelings change. A plan doesn’t. The people who t
 Three pieces make that happen:
 
 - **A cue.** Tie your workout to something that already happens every day, like your morning coffee or getting home from work. Research summarized by the [British Psychological Society’s Research Digest](https://bps.org.uk/research-digest/how-form-habit) shows habits form by repeating the same behavior in the same context until it starts automatically.
-- **A fixed weekly schedule.** Choose your training days ahead of time. “Monday, Wednesday, Friday at 7 a.m.” is a plan. “Three times this week” is a wish.
+- **A fixed weekly schedule.** Choose your training days ahead of time. “Monday, Wednesday, Friday at 7 a.m.” is a plan. “Three times this week” is a wish. Write it down where you’ll see it: the free [weekly workout planner](/tools/weekly-workout-planner) prints your week on one page with a box to tick each day.
 - **A visible record.** A streak, a calendar of ticks or a log of your weights shows progress you can’t feel day to day, and gives you a reason not to break the chain.
 
 If you want the long-term version of this, read our guide on [how to build a workout habit that sticks](/blog/how-to-build-a-workout-habit-that-sticks). It goes deeper on cues, habit loops and how long habits take to form.

@@ -106,6 +106,8 @@ For most people, two or three sessions a week with at least one rest day in betw
 - **2 days a week:** Monday and Thursday.
 - **3 days a week:** Monday, Wednesday and Friday.
 
+Want it on paper? The free [weekly workout planner](/tools/weekly-workout-planner) has a ready-made 3 day full body week you can edit, print or save as a PDF.
+
 On the days in between, walk, stretch or do some light cardio. Your muscles grow and recover between sessions, not during them. If you want more detail, our guide to [rest days and how many you need](/blog/rest-days-what-to-do-and-how-many-you-need) explains what to do on your off days.
 
 New to lifting altogether? Start with two sessions a week for the first month, use the lower end of each rep range and keep every set a little easier than you think you need. A structured plan like our [beginner gym workout plan](/blog/beginner-gym-workout-plan-your-first-4-weeks) can help you build the habit before you add volume.

@@ -1,0 +1,367 @@
+---
+import Base from "../../layouts/Base.astro";
+import { SITE } from "../../lib/site";
+import { storeBadgesHtml } from "../../lib/store-badges.mjs";
+import { WEEKDAYS, TYPES, COLORS, PRESETS, DEFAULT_PLAN, sheetHtml } from "../../lib/planner";
+import "../../styles/blog.css";
+import "../../styles/tools.css";
+
+const PATH = "/tools/weekly-workout-planner";
+const plan = DEFAULT_PLAN;
+
+const faq = [
+  { q: "Is this weekly workout planner free?", a: "Yes. It's free, there's no sign-up, and nothing is uploaded: your plan stays in your browser and in the link you copy. Print it, save it as a PDF, or keep the link to edit it next week." },
+  { q: "How do I make a weekly workout plan?", a: "Decide how many days you can train, pick a split that fits that number (full body for 2 or 3 days, upper/lower for 4, push/pull/legs for 5 or 6), put your training days on the days you are most likely to keep, and add at least one full rest day. Then write the workout for each day and how long it takes." },
+  { q: "How do I save my workout plan as a PDF?", a: "Press \"Print or save as PDF\" and choose \"Save as PDF\" (or \"Microsoft Print to PDF\") as the printer. The plan fits on one Letter or A4 page; pick your paper size before printing." },
+  { q: "How many rest days should a weekly workout plan have?", a: "Most people do well with two or three rest days a week, and at least one full day off. Easy walking or stretching on rest days is fine and helps recovery." },
+  { q: "Can I share my plan with a friend or coach?", a: "Yes. \"Copy link\" gives you a link that opens this exact plan, and \"Copy as text\" gives you a plain list you can paste into a message or your notes." },
+  { q: "How do I fill each day with workouts I saved from Instagram or TikTok?", a: "Share the workout video to the Fitsaver app. It reads the video and builds a step-by-step routine with the exercises, sets, reps and rest. Then add that routine to the matching day in Programs, and follow it with the rep counter and rest timer." },
+];
+
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    name: "Free Weekly Workout Planner",
+    url: `${SITE.url}${PATH}`,
+    applicationCategory: "HealthApplication",
+    operatingSystem: "Any",
+    offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+    publisher: { "@type": "Organization", name: "Fitsaver", url: SITE.url },
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: `${SITE.url}/` },
+      { "@type": "ListItem", position: 2, name: "Free tools", item: `${SITE.url}/tools` },
+      { "@type": "ListItem", position: 3, name: "Weekly workout planner", item: `${SITE.url}${PATH}` },
+    ],
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+  },
+];
+---
+<Base
+  title="Weekly Workout Planner: Free Printable Plan Maker | Fitsaver"
+  description="Free weekly workout planner. Fill in your training days, workouts and minutes, then print it or save it as a PDF. Ready-made weeks for every split."
+  path={PATH}
+  jsonLd={jsonLd}
+  scrubber={false}
+>
+  <style is:global>
+    .planner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1rem; align-items: start; }
+    .planner__in { display: grid; gap: 1.5rem; }
+    .planner__row2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 1.2rem; }
+    .pf { display: grid; gap: 0.45rem; font-weight: 650; font-size: 0.95rem; }
+    .pf input, .pf select, .pd input, .pd select {
+      width: 100%; min-width: 0; min-height: 44px; padding: 0 0.85rem; border: 0; border-radius: 14px;
+      background: #000; color: var(--chalk); font: inherit; font-size: 0.93rem; font-weight: 500;
+      box-shadow: inset 0 0 0 1px var(--line-2); color-scheme: dark;
+    }
+    .pf input:focus, .pf select:focus, .pd input:focus, .pd select:focus { outline: none; box-shadow: inset 0 0 0 1.5px var(--lime); }
+    .pdays { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.55rem; }
+    .pd { display: grid; grid-template-columns: 3.2rem minmax(0, 1.1fr) minmax(0, 1.5fr) 4.6rem; gap: 0.4rem; align-items: center; padding: 0.55rem; border-radius: 18px; background: #000; box-shadow: inset 0 0 0 1px var(--line); }
+    .pd > b { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--smoke); padding-left: 0.3rem; }
+    .pd .pd-notes { grid-column: 2 / -1; }
+    .pd.is-rest .pd-name, .pd.is-rest .pd-min { opacity: 0.45; }
+    .pd input, .pd select { min-height: 40px; border-radius: 12px; padding: 0 0.6rem; background: var(--card); }
+    .sheet-wrap { position: sticky; top: 88px; display: grid; gap: 0.8rem; }
+    .sheet {
+      --pc: #c9e600;
+      color: #111; background: #fff; border-radius: 18px; padding: 1.6rem 1.6rem 1.2rem;
+      font-family: var(--font); box-shadow: 0 30px 80px -30px rgba(0, 0, 0, 0.7);
+    }
+    .ps-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem; padding-bottom: 0.9rem; border-bottom: 3px solid var(--pc); }
+    .ps-kicker { margin: 0; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #666; }
+    .ps-title { margin: 0.2rem 0 0; font-size: 1.6rem; line-height: 1.05; letter-spacing: -0.03em; font-weight: 800; color: #111; }
+    .ps-stats { list-style: none; margin: 0; padding: 0; display: flex; gap: 0.8rem; font-size: 0.72rem; color: #666; text-align: right; }
+    .ps-stats li { display: grid; }
+    .ps-stats b { font-size: 1.2rem; color: #111; line-height: 1.1; }
+    .ps-week { list-style: none; margin: 0; padding: 0; }
+    .ps-day { display: grid; grid-template-columns: 1.3rem 3.4rem minmax(0, 1fr) 3rem; gap: 0.75rem; align-items: center; padding: 0.7rem 0; border-bottom: 1px solid #e5e5e5; break-inside: avoid; }
+    .ps-box { width: 1.15rem; height: 1.15rem; border: 2px solid #111; border-radius: 4px; }
+    .ps-when { display: grid; line-height: 1.15; }
+    .ps-when b { font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.04em; }
+    .ps-when small { font-size: 0.72rem; color: #666; }
+    .ps-what { display: grid; gap: 0.1rem; line-height: 1.25; min-width: 0; }
+    .ps-what b { font-size: 1rem; overflow-wrap: anywhere; }
+    .ps-what small { font-size: 0.78rem; color: #555; overflow-wrap: anywhere; }
+    .ps-tag { justify-self: start; padding: 0.05rem 0.45rem; border-radius: 999px; background: var(--pc); color: #000; font-size: 0.62rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; }
+    .sheet[data-color="mono"] .ps-tag, .sheet[data-color="pink"] .ps-tag, .sheet[data-color="teal"] .ps-tag { color: #fff; }
+    .ps-day--rest .ps-tag { background: #ececec; color: #555 !important; }
+    .ps-day--rest .ps-what b { color: #777; }
+    .ps-min { display: grid; text-align: right; line-height: 1.1; }
+    .ps-min b { font-size: 1.05rem; }
+    .ps-min small { font-size: 0.68rem; color: #666; }
+    .ps-foot { padding-top: 0.9rem; }
+    .ps-lines { display: grid; gap: 0.35rem; }
+    .ps-lines p { margin: 0.4rem 0 0; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #666; }
+    .ps-lines span { display: block; height: 1.5rem; border-bottom: 1px solid #cfcfcf; }
+    .ps-brand { margin: 0.9rem 0 0; font-size: 0.66rem; color: #888; text-align: center; }
+    .planner button.chip { all: unset; position: relative; cursor: pointer; }
+    .planner button.chip:focus-visible span { outline: 2px solid var(--lime); outline-offset: 3px; }
+    .planner .seg--4 { display: grid; grid-template-columns: repeat(4, 1fr); width: 100%; }
+    .planner .seg--4 span { min-width: 0; padding: 0 0.3rem; font-size: 0.85rem; }
+    .planner .seg--2 { display: grid; grid-template-columns: repeat(2, 1fr); width: 100%; }
+    @media (max-width: 1000px) { .planner { grid-template-columns: 1fr; } .sheet-wrap { position: static; } }
+    @media (max-width: 560px) {
+      .planner__row2 { grid-template-columns: 1fr; }
+      .pd { grid-template-columns: 2.8rem minmax(0, 1fr) 4.2rem; }
+      .pd .pd-type { grid-column: 2 / -1; }
+      .pd > b { grid-row: 1 / 3; align-self: start; padding-top: 0.7rem; }
+      .sheet { padding: 1.1rem 1rem 1rem; }
+      .ps-head { flex-direction: column; align-items: flex-start; }
+      .ps-stats { text-align: left; }
+      .ps-day { grid-template-columns: 1.1rem 2.9rem minmax(0, 1fr) 2.6rem; gap: 0.55rem; }
+    }
+    #print-sheet { display: none; }
+    @media print {
+      html, body { background: #fff !important; margin: 0 !important; padding: 0 !important; min-height: 0 !important; height: auto !important; }
+      body > *:not(#print-sheet) { display: none !important; }
+      #print-sheet { display: block !important; box-shadow: none; border-radius: 0; padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      #print-sheet .ps-day { padding: 0.95rem 0; }
+      #print-sheet .ps-lines span { height: 2rem; }
+    }
+  </style>
+  <style id="page-size" is:inline>@page { size: letter; margin: 14mm; }</style>
+
+  <section class="wrap tool-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/tools">Free tools</a><span aria-hidden="true">/</span><span>Weekly workout planner</span></nav>
+    <h1>Weekly workout planner</h1>
+    <p class="lede">Plan your training week, then print it or save it as a PDF. Start from a ready-made week or fill in your own.</p>
+  </section>
+
+  <section class="wrap planner" data-planner>
+    <form class="planner__in tool-card" onsubmit="return false" aria-label="Plan your week">
+      <fieldset class="chips">
+        <legend>Start from <small>replaces the days below</small></legend>
+        {Object.entries(PRESETS).map(([id, p]) => (
+          <button type="button" class="chip" data-preset={id}><span>{p.label}</span></button>
+        ))}
+      </fieldset>
+
+      <div class="planner__row2">
+        <label class="pf">Plan name<input name="title" type="text" maxlength="60" value={plan.title} autocomplete="off" /></label>
+        <label class="pf">Week of <input name="week" type="date" /></label>
+      </div>
+
+      <fieldset>
+        <legend>Your days <small>pick a type, then name the workout</small></legend>
+        <ol class="pdays">
+          {WEEKDAYS.map((day, i) => {
+            const d = plan.days[i];
+            return (
+              <li class={`pd${d.type === "rest" ? " is-rest" : ""}`} data-day={i}>
+                <b>{day.slice(0, 3)}</b>
+                <select class="pd-type" name={`type${i}`} aria-label={`${day} type`}>
+                  {Object.entries(TYPES).map(([id, t]) => <option value={id} selected={id === d.type}>{t.label}</option>)}
+                </select>
+                <input class="pd-name" name={`name${i}`} type="text" maxlength="40" value={d.name} placeholder="Workout, e.g. Upper body" aria-label={`${day} workout`} autocomplete="off" />
+                <input class="pd-min" name={`min${i}`} type="number" min="0" max="300" step="5" inputmode="numeric" value={d.min || ""} placeholder="min" aria-label={`${day} minutes`} />
+                <input class="pd-notes" name={`notes${i}`} type="text" maxlength="90" value={d.notes} placeholder="Notes: exercises, a video to follow, a step goal" aria-label={`${day} notes`} autocomplete="off" />
+              </li>
+            );
+          })}
+        </ol>
+      </fieldset>
+
+      <div class="planner__row2">
+        <fieldset>
+          <legend>Week starts</legend>
+          <div class="seg seg--2">
+            <label><input type="radio" name="start" value="mon" checked /><span>Monday</span></label>
+            <label><input type="radio" name="start" value="sun" /><span>Sunday</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Paper</legend>
+          <div class="seg seg--2">
+            <label><input type="radio" name="paper" value="letter" checked /><span>Letter</span></label>
+            <label><input type="radio" name="paper" value="a4" /><span>A4</span></label>
+          </div>
+        </fieldset>
+      </div>
+      <fieldset>
+        <legend>Colour</legend>
+        <div class="seg seg--4">
+          {Object.entries(COLORS).map(([id, c]) => (
+            <label><input type="radio" name="color" value={id} checked={id === plan.color} /><span>{c.label}</span></label>
+          ))}
+        </div>
+      </fieldset>
+    </form>
+
+    <div class="sheet-wrap">
+      <div class="sheet" data-sheet data-color={plan.color} style={`--pc:${COLORS[plan.color].c}`} aria-live="polite" set:html={sheetHtml(plan)} />
+      <div class="gen__actions">
+        <button class="btn" type="button" data-print>Print or save as PDF</button>
+        <button class="btn btn--ghost" type="button" data-share>Copy link</button>
+        <button class="btn btn--ghost" type="button" data-copy>Copy as text</button>
+        <span class="gen__toast" role="status" data-toast></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap tool-copy">
+    <aside class="app-cta">
+      <div>
+        <p class="app-cta__lead">Fill each day with workouts you saved</p>
+        <p class="app-cta__title">Saved a workout reel for one of these days? Share it from Instagram, TikTok, YouTube or Facebook to Fitsaver and it builds the routine with exercises, sets, reps and rest. Add it to that day in Programs and tick it off as you go.</p>
+        <Fragment set:html={storeBadgesHtml({ campaign: "tool-weekly-planner", size: "md" })} />
+      </div>
+    </aside>
+
+    <div class="prose">
+      <h2>How to plan your workout week</h2>
+      <ol>
+        <li><b>Count the days you can really train.</b> Look at last month, not your best week. Three days you keep beat six you skip.</li>
+        <li><b>Pick a structure for that number.</b> Two or three days: full body. Four days: upper/lower. Five or six days: push, pull and legs, or upper/lower plus push, pull, legs. The <a href="/tools/workout-split-builder">workout split builder</a> fills every day with a full workout if you want one made for you.</li>
+        <li><b>Put workouts on the days you'll keep.</b> Busy Wednesday? Make it a rest day. Try not to train the same muscles hard two days in a row.</li>
+        <li><b>Add the details.</b> Name each workout, add how long it takes, and note the main exercises or the video you'll follow.</li>
+        <li><b>Print it and tick it off.</b> A plan on the fridge or in your gym bag is harder to ignore than one in a notes app.</li>
+      </ol>
+
+      <h2>Sample weeks</h2>
+      <table>
+        <thead><tr><th>Goal</th><th>Days</th><th>Week</th></tr></thead>
+        <tbody>
+          <tr><td>Beginner, general fitness</td><td>3</td><td>Mon full body, Wed full body, Fri full body, plus an easy walk on Saturday</td></tr>
+          <tr><td>Build muscle</td><td>4</td><td>Mon upper, Tue lower, Thu upper, Fri lower (see the <a href="/blog/4-day-workout-split-3-proven-templates-for-every-goal">4 day split guide</a>)</td></tr>
+          <tr><td>Build muscle, more time</td><td>5</td><td>Upper, lower, rest, push, pull, legs, rest (see the <a href="/blog/5-day-workout-split-for-muscle-gain">5 day split</a>)</td></tr>
+          <tr><td>Fat loss</td><td>3 + 3</td><td>Three full-body strength days with cardio or intervals on three other days</td></tr>
+          <tr><td>Home, no gym</td><td>4 to 6</td><td>Bodyweight or band strength twice, a short HIIT, walks and a mobility day</td></tr>
+        </tbody>
+      </table>
+      <p>Each of these is one click away under "Start from". Change anything you like: every field on the sheet is yours to edit.</p>
+
+      <h2>Keep the plan going after this week</h2>
+      <ul>
+        <li><b>Reuse the link.</b> "Copy link" saves the whole plan in the address. Open it next week, change the date and print again.</li>
+        <li><b>Progress a little each week.</b> Add a rep or a small amount of weight to the main lifts. The <a href="/tools/one-rep-max-calculator">one rep max calculator</a> gives you working weights for heavy days.</li>
+        <li><b>Need a workout for a day?</b> The <a href="/tools/workout-generator">workout generator</a> builds one for your goal, time and equipment.</li>
+        <li><b>Struggling to stick with it?</b> Read <a href="/blog/how-to-create-a-workout-schedule-you-will-actually-stick-to">how to create a workout schedule you'll actually stick to</a>.</li>
+      </ul>
+    </div>
+
+    <div class="faq-list">
+      <h2>Frequently asked questions</h2>
+      {faq.map((f) => (
+        <details class="faq-item">
+          <summary>{f.q}</summary>
+          <p>{f.a}</p>
+        </details>
+      ))}
+    </div>
+  </section>
+</Base>
+
+<script>
+  import { PRESETS, DEFAULT_PLAN, COLORS, sheetHtml, planText, toParams, fromParams, type Plan, type DayType, type Color } from "../../lib/planner";
+
+  const root = document.querySelector<HTMLElement>("[data-planner]")!;
+  const form = root.querySelector("form")!;
+  const sheet = root.querySelector<HTMLElement>("[data-sheet]")!;
+  const $ = <T extends Element = HTMLElement>(s: string) => root.querySelector<T>(s)!;
+  const field = (n: string) => form.querySelector<HTMLInputElement>(`[name="${n}"]`)!;
+  let plan: Plan = structuredClone(DEFAULT_PLAN);
+  let used = false;
+  let toastT = 0;
+  // A copy of the sheet at the top level of <body>, so printing shows only the plan on one page.
+  const printSheet = document.createElement("div");
+  printSheet.id = "print-sheet";
+  printSheet.className = "sheet";
+  document.body.appendChild(printSheet);
+
+  function write() {
+    field("title").value = plan.title;
+    field("week").value = plan.week;
+    plan.days.forEach((d, i) => {
+      (form.querySelector(`[name=type${i}]`) as HTMLSelectElement).value = d.type;
+      field(`name${i}`).value = d.name;
+      field(`min${i}`).value = d.min ? String(d.min) : "";
+      field(`notes${i}`).value = d.notes;
+    });
+    const set = (name: string, v: string) => { const el = form.querySelector<HTMLInputElement>(`input[name=${name}][value="${v}"]`); if (el) el.checked = true; };
+    set("start", plan.sunday ? "sun" : "mon"); set("paper", plan.paper); set("color", plan.color);
+  }
+
+  function read() {
+    const v = (n: string) => form.querySelector<HTMLInputElement>(`input[name=${n}]:checked`)!.value;
+    plan = {
+      title: field("title").value.trim(),
+      week: field("week").value,
+      sunday: v("start") === "sun",
+      paper: v("paper") === "a4" ? "a4" : "letter",
+      color: v("color") as Color,
+      days: plan.days.map((_, i) => ({
+        type: (form.querySelector(`[name=type${i}]`) as HTMLSelectElement).value as DayType,
+        name: field(`name${i}`).value.trim(),
+        min: Math.max(0, Math.min(300, parseInt(field(`min${i}`).value) || 0)),
+        notes: field(`notes${i}`).value.trim(),
+      })),
+    };
+  }
+
+  function render() {
+    sheet.innerHTML = sheetHtml(plan);
+    sheet.dataset.color = plan.color;
+    sheet.style.setProperty("--pc", COLORS[plan.color].c);
+    printSheet.innerHTML = sheet.innerHTML;
+    printSheet.dataset.color = plan.color;
+    printSheet.style.setProperty("--pc", COLORS[plan.color].c);
+    form.querySelectorAll<HTMLElement>("[data-day]").forEach((li, i) => li.classList.toggle("is-rest", plan.days[i].type === "rest"));
+    document.getElementById("page-size")!.textContent = `@page { size: ${plan.paper}; margin: 14mm; }`;
+  }
+
+  const link = () => `${location.origin}${location.pathname}?${toParams(plan)}`;
+
+  function track(action: string) {
+    (window as any).plausible?.("tool_use", { props: { tool: "weekly-planner", action } });
+    (window as any).gtag?.("event", "tool_use", { tool: "weekly-planner", action });
+  }
+
+  function toast(msg: string) {
+    const t = $("[data-toast]");
+    t.textContent = msg;
+    t.classList.add("is-on");
+    clearTimeout(toastT);
+    toastT = window.setTimeout(() => t.classList.remove("is-on"), 2400);
+  }
+
+  async function copy(text: string, msg: string) {
+    try { await navigator.clipboard.writeText(text); toast(msg); }
+    catch { toast("Copying isn’t allowed here. Select the text and copy it."); }
+  }
+
+  function changed() {
+    read();
+    render();
+    history.replaceState(null, "", link());
+    if (!used) { used = true; track("build"); }
+  }
+
+  form.addEventListener("input", changed);
+  form.addEventListener("change", changed);
+
+  form.querySelectorAll<HTMLButtonElement>("[data-preset]").forEach((b) =>
+    b.addEventListener("click", () => {
+      plan.days = PRESETS[b.dataset.preset!].days.map((d) => ({ ...d }));
+      write();
+      changed();
+      track("preset");
+    }),
+  );
+
+  $("[data-print]").addEventListener("click", () => { track("print"); window.print(); });
+  $("[data-share]").addEventListener("click", () => { copy(link(), "Link copied. It opens this exact plan."); track("share"); });
+  $("[data-copy]").addEventListener("click", () => { copy(planText(plan), "Plan copied"); track("copy"); });
+
+  const shared = fromParams(new URLSearchParams(location.search));
+  if (shared) plan = shared;
+  write();
+  render();
+</script>

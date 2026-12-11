@@ -18,6 +18,12 @@ const tools = [
     art: "split",
   },
   {
+    href: "/tools/weekly-workout-planner",
+    name: "Weekly workout planner",
+    text: "Plan your training week day by day, then print it or save it as a PDF. Ready-made weeks for every split.",
+    art: "plan",
+  },
+  {
     href: "/tools/one-rep-max-calculator",
     name: "One rep max calculator",
     text: "Estimate your 1RM from any set, get working weights for every rep range, and see which plates to load.",
@@ -33,7 +39,7 @@ const jsonLd = {
 ---
 <Base
   title="Free Fitness Tools: Workout Generator, Split Builder, 1RM | Fitsaver"
-  description="Free fitness tools from Fitsaver. Build a workout or a full weekly split for your goal and equipment, or calculate your one rep max and training weights."
+  description="Free fitness tools from Fitsaver. Build a workout or a weekly split, print a weekly workout plan, or calculate your one rep max and training weights."
   path="/tools"
   jsonLd={jsonLd}
   scrubber={false}
@@ -44,10 +50,12 @@ const jsonLd = {
   </section>
   <section class="wrap tools-grid">
     {tools.map((t, i) => (
-      <a class="tool-tile tool-card" href={t.href} style={`--c:${["#E2FF2E", "#FF6BAE", "#4FE3D1"][i % 3]}`}>
+      <a class="tool-tile tool-card" href={t.href} style={`--c:${["#E2FF2E", "#FF6BAE", "#4FE3D1", "#FFB547"][i % 4]}`}>
         <div class={`tool-tile__art tool-tile__art--${t.art}`} aria-hidden="true">
           {t.art === "split" ? (
             <ul>{["Mon  Upper", "Tue  Lower", "Thu  Upper", "Fri  Lower"].map((n) => <li><i></i>{n}</li>)}</ul>
+          ) : t.art === "plan" ? (
+            <ul>{["Mon  Upper body", "Tue  Lower body", "Wed  Rest", "Thu  Upper body"].map((n) => <li><i></i>{n}</li>)}</ul>
           ) : t.art === "gen" ? (
             <ul>{["Goblet squat", "Dumbbell bench press", "Romanian deadlift", "One-arm row"].map((n) => <li><i></i>{n}</li>)}</ul>
           ) : (

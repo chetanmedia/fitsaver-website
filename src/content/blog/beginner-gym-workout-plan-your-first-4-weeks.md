@@ -19,7 +19,7 @@ A full-body plan is also forgiving. Miss a Wednesday on a body-part split and a 
 
 ## How the plan is structured
 
-You’ll alternate two workouts, A and B, three days a week with at least one rest day between sessions. Monday, Wednesday and Friday is the classic layout, but any three non-consecutive days work.
+You’ll alternate two workouts, A and B, three days a week with at least one rest day between sessions. Monday, Wednesday and Friday is the classic layout, but any three non-consecutive days work. To keep the week in front of you, put A and B on a printable sheet with the free [weekly workout planner](/tools/weekly-workout-planner) and tick off each session as you finish it.
 
 - **Week 1:** A, B, A
 - **Week 2:** B, A, B
