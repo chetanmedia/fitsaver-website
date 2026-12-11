@@ -34,7 +34,7 @@ Three things make a plan work for anxiety specifically:
 - **It is short.** Four or five exercises is plenty. A long plan creates more chances to get stuck.
 - **It is on your phone.** Checking your phone between sets is completely normal at the gym, so following a plan looks like nothing at all.
 
-If you already save workout videos from Instagram or TikTok, you have most of the raw material. The trick is turning a saved reel into a list you can follow, which is exactly what the sections below help with. For a deeper look at why saving alone is not enough, see [why saving workout reels isn’t helping your fitness](/blog/why-saving-workout-reels-isnt-helping-your-fitness-and-what-to-do-instead).
+If you already save workout videos from Instagram or TikTok, you have most of the raw material. The trick is turning a saved reel into a list you can follow, which is exactly what the sections below help with. For a deeper look at why saving alone is not enough, see [why saving workout reels isn’t helping your fitness](</blog/why-saving-workout-reels-isn’t-helping-your-fitness-(and-what-to-do-instead)>).
 
 ![Woman seen from behind pulling a lat pulldown bar toward her upper chest on a cable machine](https://images.unsplash.com/photo-1534872850130-5355701fcc89?crop=entropy&cs=srgb&fm=jpg&ixlib=rb-4.1.0&q=80&w=1600&auto=format)
 
