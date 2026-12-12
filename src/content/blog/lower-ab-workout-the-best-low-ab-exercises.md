@@ -7,7 +7,7 @@ image: "https://framerusercontent.com/images/yDCnjGRUvr1RfDXXxGGlt1XwLpc.jpg"
 imageAlt: "Lower Ab Workout: The Best Low Ab Exercises"
 source: "site"
 ---
-The best low ab workout doesn’t need fancy equipment or a hundred reps of anything. It needs a handful of moves that curl your pelvis up toward your ribs, done slowly enough that your abs do the work instead of your hip flexors. This guide covers what “lower abs” really means, the seven best lower ab exercises from easiest to hardest, a ready-to-follow lower ab workout routine card, and how to turn the ab workout lower-body reels you’ve saved into a plan you’ll actually repeat.
+The best low ab workout doesn’t need fancy equipment or a hundred reps of anything. It needs a handful of moves that curl your pelvis up toward your ribs, done slowly enough that your abs do the work instead of your hip flexors. This guide covers what “lower abs” really means, the seven best lower ab exercises from easiest to hardest, a ready-to-follow lower ab workout routine card, and how to turn the ab workout lower-body reels you’ve saved into a plan you’ll actually repeat. If you’re just starting out, the [15-minute beginner ab workout](/blog/beginner-ab-workout-starter-routine) is a gentler first step.
 
 ## Do lower abs really exist?
 

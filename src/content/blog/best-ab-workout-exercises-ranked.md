@@ -18,7 +18,7 @@ Every exercise here was scored on four things:
 - **Accessibility:** how much equipment it needs and whether beginners can learn it safely.
 - **Carryover:** how well the strength transfers to lifting, running and everyday movement.
 
-The result favors anti-movement drills and loaded crunches over endless high-rep sit-ups. Those still have a place, but they rarely deserve the top spots.
+The result favors anti-movement drills and loaded crunches over endless high-rep sit-ups. Those still have a place, but they rarely deserve the top spots. If you’re brand new to core training, start with our [beginner ab workout starter routine](/blog/beginner-ab-workout-starter-routine) before working up this list.
 
 ## The 10 best ab workout exercises, ranked
 

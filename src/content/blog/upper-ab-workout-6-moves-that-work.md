@@ -11,7 +11,7 @@ An upper ab workout is built around one movement: curling your rib cage down tow
 
 ## What the upper abs actually are
 
-Your rectus abdominis is one muscle, divided by bands of connective tissue into the segments people call a six-pack. When people say “upper abs,” they mean the top segments, just below the chest.
+Your rectus abdominis is one muscle, divided by bands of connective tissue into the segments people call a six-pack. When people say “upper abs,” they mean the top segments, just below the chest. (New to ab training? Build a base first with this [starter ab workout for beginners](/blog/beginner-ab-workout-starter-routine).)
 
 Because it is one muscle, every ab exercise works the whole thing to some degree. What changes is the emphasis. Movements that start at the top, where your shoulders and rib cage curl down while your hips stay still, tend to be felt most in the upper section. Movements where your legs and pelvis move toward a fixed upper body tend to be felt lower down.
 
