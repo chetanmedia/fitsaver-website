@@ -120,13 +120,30 @@ if (scrub) {
 document.addEventListener("click", (e) => {
   const a = (e.target as HTMLElement).closest<HTMLAnchorElement>("[data-track]");
   if (!a) return;
+  const device = (window as any).__device || "unknown";
   (window as any).gtag?.("event", "store_click", {
     store: a.dataset.track,
+    device,
     page_path: location.pathname,
     link_url: a.href,
   });
-  (window as any).plausible?.("Store Click", { props: { store: a.dataset.track || "", page: location.pathname } });
+  (window as any).plausible?.("Store Click", { props: { store: a.dataset.track || "", device, page: location.pathname } });
 });
+
+/* Computers: single "Get the app" buttons open the QR code instead of a store page they can't use. */
+const getDialog = document.querySelector<HTMLDialogElement>("[data-get-dialog]");
+if ((window as any).__device === "desktop" && getDialog) {
+  document.querySelectorAll<HTMLAnchorElement>("[data-smart-store]").forEach((a) => {
+    a.addEventListener("click", (e) => {
+      e.preventDefault();
+      getDialog.showModal();
+      (window as any).gtag?.("event", "get_app_qr_open", { page_path: location.pathname });
+      (window as any).plausible?.("QR Open", { props: { page: location.pathname } });
+    });
+  });
+  getDialog.querySelector("[data-get-close]")?.addEventListener("click", () => getDialog.close());
+  getDialog.addEventListener("click", (e) => { if (e.target === getDialog) getDialog.close(); });
+}
 
 /* Android visitors get Google Play on single "Get the app" buttons. */
 if (/android/i.test(navigator.userAgent)) {

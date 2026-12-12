@@ -1,0 +1,39 @@
+---
+// QR code target. Phones are sent straight to their store; anything else sees both buttons.
+// ?c=<campaign> says which page's QR code was scanned (it reaches Google Play as utm_campaign).
+import Base from "../layouts/Base.astro";
+import { APP_STORE_URL } from "../lib/store-badges.mjs";
+---
+<Base title="Get FitSaver | Fitsaver" description="Get FitSaver for iPhone or Android." path="/get" noindex scrubber={false}>
+  <section class="wrap get-page">
+    <h1>Opening your app store…</h1>
+    <p>FitSaver is free on iPhone and Android.</p>
+    <div class="stores stores--md get-page__stores">
+      <a class="store" href={APP_STORE_URL} data-track="app_store" data-get="ios"><span class="store__txt"><small>Download on the</small><b>App Store</b></span></a>
+      <a class="store" href="https://play.google.com/store/apps/details?id=com.fitsaver.app" data-track="google_play" data-get="android"><span class="store__txt"><small>Get it on</small><b>Google Play</b></span></a>
+    </div>
+  </section>
+</Base>
+
+<script>
+  const c = new URLSearchParams(location.search).get("c") || "qr";
+  const play = `https://play.google.com/store/apps/details?id=com.fitsaver.app&referrer=${encodeURIComponent(`utm_source=qr&utm_campaign=${c}`)}`;
+  document.querySelector<HTMLAnchorElement>('[data-get="android"]')!.href = play;
+  const d = (window as any).__device;
+  const target = d === "ios" ? document.querySelector<HTMLAnchorElement>('[data-get="ios"]')!.href : d === "android" ? play : "";
+  if (target) {
+    (window as any).gtag?.("event", "qr_scan", { device: d, campaign: c });
+    (window as any).plausible?.("QR Scan", { props: { device: d, campaign: c } });
+    setTimeout(() => location.replace(target), 150);
+  } else {
+    document.querySelector("h1")!.textContent = "Get FitSaver on your phone";
+  }
+</script>
+
+<style>
+  .get-page { min-height: 70vh; display: grid; place-content: center; justify-items: center; gap: 0.8rem; text-align: center; padding-top: 8rem; padding-bottom: 6rem; }
+  .get-page h1 { margin: 0; font-size: var(--step-3); letter-spacing: -0.03em; }
+  .get-page p { margin: 0 0 0.8rem; color: var(--smoke); }
+  /* Show both buttons here whatever the device. */
+  .get-page__stores > .store { display: inline-flex !important; }
+</style>

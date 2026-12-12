@@ -44,11 +44,21 @@ const {
 const canonical = absoluteUrl(path);
 const ogImage = image.startsWith("http") ? image : SITE.url + image;
 const ld = Array.isArray(jsonLd) ? jsonLd : jsonLd ? [jsonLd] : [];
+import { desktopGetHtml } from "../lib/store-badges.mjs";
 ---
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <script is:inline>
+      (function () {
+        var ua = navigator.userAgent, d = "desktop";
+        if (/android/i.test(ua)) d = "android";
+        else if (/iphone|ipad|ipod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1)) d = "ios";
+        document.documentElement.classList.add("dev-" + d);
+        window.__device = d;
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{title}</title>
     <meta name="description" content={description} />
@@ -89,6 +99,11 @@ const ld = Array.isArray(jsonLd) ? jsonLd : jsonLd ? [jsonLd] : [];
       <slot />
     </main>
     <Footer />
+    <dialog class="get-dialog" data-get-dialog aria-labelledby="get-dialog-title">
+      <p class="get-dialog__title" id="get-dialog-title">Get FitSaver on your phone</p>
+      <Fragment set:html={desktopGetHtml("header")} />
+      <button class="get-dialog__close" type="button" data-get-close aria-label="Close">×</button>
+    </dialog>
     <script>
       import "../scripts/site";
     </script>

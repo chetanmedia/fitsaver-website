@@ -538,3 +538,36 @@ p, h1, h2, h3, h4, h5, h6, figure, blockquote, ul, ol { margin: 0; }
     scroll-behavior: auto !important;
   }
 }
+
+/* ------------------------------------------------------------------ platform-aware store buttons
+   <html> gets dev-ios / dev-android / dev-desktop from a tiny script in <head>.
+   Without JavaScript both store buttons show, as before. */
+.stores__desk { display: none; }
+.dev-ios .store--android, .dev-android .store--ios { display: none; }
+.dev-desktop .stores > .store { display: none; }
+.dev-desktop .stores__desk { display: flex; }
+.stores__desk { align-items: center; gap: 1.1rem; padding: 0.85rem 1.2rem 0.85rem 0.85rem; border-radius: 20px; background: #000; box-shadow: inset 0 0 0 1px var(--line-2); max-width: 30rem; text-align: left; }
+.stores__desk .qr { flex: none; width: 112px; height: 112px; border-radius: 12px; }
+.stores__desk-txt { display: grid; gap: 0.3rem; line-height: 1.35; }
+.stores__desk-txt b { font-weight: 700; font-size: 1.02rem; color: var(--chalk); }
+.stores__desk-txt span { color: var(--smoke); font-size: 0.9rem; }
+.stores__desk-txt small { color: var(--smoke-2); font-size: 0.8rem; }
+.stores__desk-txt small a { color: var(--smoke); text-decoration: underline; text-underline-offset: 2px; }
+.stores__desk-txt small a:hover { color: var(--chalk); }
+.stores__mail { justify-self: start; margin-top: 0.25rem; padding: 0.45rem 0.9rem; border-radius: 999px; background: var(--lime); color: #000 !important; font-weight: 650; font-size: 0.88rem; text-decoration: none !important; transition: background-color 0.2s; }
+.stores__mail:hover { background: #fff; }
+.stores--sm .stores__desk { padding: 0.65rem 0.9rem 0.65rem 0.65rem; gap: 0.85rem; }
+.stores--sm .stores__desk .qr { width: 88px; height: 88px; border-radius: 10px; }
+.stores--sm .stores__desk-txt b { font-size: 0.92rem; }
+
+.get-dialog { border: 0; padding: 1.6rem; border-radius: 26px; background: var(--ink-2, #111); color: var(--chalk); box-shadow: 0 30px 80px rgba(0,0,0,0.6), inset 0 0 0 1px var(--line-2); max-width: min(92vw, 34rem); }
+.get-dialog::backdrop { background: rgba(0, 0, 0, 0.6); backdrop-filter: blur(6px); }
+.get-dialog[open] { animation: get-in 0.3s ease-out; }
+@keyframes get-in { from { opacity: 0; transform: translateY(8px); } }
+.get-dialog__title { margin: 0 2.5rem 1rem 0; font-size: 1.4rem; font-weight: 700; letter-spacing: -0.02em; }
+.get-dialog .stores__desk { display: flex; background: none; box-shadow: none; padding: 0; }
+.get-dialog .stores__desk .qr { width: 150px; height: 150px; }
+.get-dialog__close { position: absolute; top: 0.9rem; right: 0.9rem; width: 40px; height: 40px; border: 0; border-radius: 50%; background: var(--card); color: var(--chalk); font-size: 1.4rem; line-height: 1; cursor: pointer; }
+.get-dialog__close:hover { background: #2a2a2e; }
+@media (max-width: 480px) { .stores__desk { flex-direction: column; align-items: flex-start; } }
+@media (prefers-reduced-motion: reduce) { .get-dialog[open] { animation: none; } }
