@@ -101,7 +101,7 @@ Rolling after training is a nice way to cool down. Pair it with a couple of easy
 
 ### On rest days
 
-A short recovery session on a rest day can help you feel less stiff before your next hard workout. If you train on a split, slot it in on the off days of your [4-day workout split](/blog/4-day-workout-split-3-proven-templates-for-every-goal) or whichever plan you follow from our [workout split guide](/blog/workout-split-guide-how-to-pick-the-right-3-4-5-or-6-day-split).
+A short recovery session on a rest day can help you feel less stiff before your next hard workout, and it pairs well with an easy walk or one of our other [active rest day ideas](/blog/active-rest-day-ideas). If you train on a split, slot it in on the off days of your [4-day workout split](/blog/4-day-workout-split-3-proven-templates-for-every-goal) or whichever plan you follow from our [workout split guide](/blog/workout-split-guide-how-to-pick-the-right-3-4-5-or-6-day-split).
 
 ![Runner sitting on a red track stretching toward his foot after a run](https://framerusercontent.com/images/QWjR5RJm3gYyCqxecQxZAE4lJ8.jpg)
 

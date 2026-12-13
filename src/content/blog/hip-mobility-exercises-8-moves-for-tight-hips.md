@@ -116,7 +116,7 @@ Run this once a day, or on rest days and after lower-body workouts. It takes abo
 6. **Butterfly stretch:** 1 hold of 45 seconds
 7. **Deep squat hold:** 3 holds of 20 seconds, 15 seconds rest
 
-Pair it with the guidance in our [rest days guide](/blog/rest-days-what-to-do-and-how-many-you-need) for an easy recovery day, and add [IT band foam rolling](/blog/foam-rolling-the-it-band-how-to-do-it-right) if the outside of your thigh feels tight too.
+Pair it with the guidance in our [rest days guide](/blog/rest-days-what-to-do-and-how-many-you-need) for an easy recovery day, and add [IT band foam rolling](/blog/foam-rolling-the-it-band-how-to-do-it-right) if the outside of your thigh feels tight too. For more ways to move on those days, browse our [active rest day ideas](/blog/active-rest-day-ideas).
 
 Want to follow along instead of reading off your phone? Find a reel or video of a hip mobility routine on Instagram, TikTok, YouTube or Facebook, tap Share and choose **Fitsaver** (or paste the link into the app). Fitsaver analyzes the video and builds a step-by-step routine, with each exercise linked to its moment in the original video. Edit the holds and rest to match the card above, file it in a Mobility catalog, and use the rest timer to time each hold.
 

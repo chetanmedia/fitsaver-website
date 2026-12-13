@@ -100,7 +100,7 @@ A little, often, works better than a long session once a week. Most people notic
 
 - **Daily or on workdays:** run the 10-minute routine card below, or just three of the drills during a break from your desk.
 - **Before upper body workouts:** use arm circles, pass-throughs, wall slides and band pull-aparts as a warm-up. They pair well with a [back workout for gym and home](/blog/back-workout-7-best-back-exercises-for-gym-and-home) or a push day.
-- **On rest days:** a full mobility session is an easy way to move without adding fatigue. See [what to do on rest days](/blog/rest-days-what-to-do-and-how-many-you-need) for more ideas.
+- **On rest days:** a full mobility session is an easy way to move without adding fatigue. See [what to do on rest days](/blog/rest-days-what-to-do-and-how-many-you-need) for more ideas, or try one of these [active rest day ideas and a 25-minute recovery routine](/blog/active-rest-day-ideas).
 
 Mobility work also counts toward a balanced week. The [CDC’s physical activity guidelines for adults](https://www.cdc.gov/physical-activity-basics/guidelines/adults.html) recommend muscle-strengthening activity that works all major muscle groups at least two days a week, so pairing these drills with rows, presses and pull-aparts covers both range and strength.
 
