@@ -31,7 +31,7 @@ This is your main lift. Set your shoulder blades back and down, keep your feet p
 
 ### 2. Incline dumbbell press
 
-A 30 to 45-degree incline shifts more work to the upper chest. Dumbbells also let each arm move freely, which many lifters find easier on the shoulders. Lower the weights until you feel a stretch across your chest, then press them up and slightly together. For more upper chest options, see our [upper chest workout](/blog/upper-chest-workout).
+A 30 to 45-degree incline shifts more work to the upper chest. Dumbbells also let each arm move freely, which many lifters find easier on the shoulders. Lower the weights until you feel a stretch across your chest, then press them up and slightly together. For more upper chest options, see our [upper chest workout](/blog/upper-chest-workout), or train the whole chest with only dumbbells using this [dumbbell chest workout](/blog/dumbbell-chest-workout).
 
 ### 3. Pec deck or cable crossover
 

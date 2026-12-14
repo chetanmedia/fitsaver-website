@@ -92,7 +92,7 @@ Place an incline bench between the cable towers with the pulleys set low. Lie ba
 
 ## How to program a cable chest workout
 
-You can run a full cable chest workout on its own, or use two or three of these exercises after a barbell or dumbbell press. Either way, the basic rules are the same.
+You can run a full cable chest workout on its own, or use two or three of these exercises after a barbell or dumbbell press. Either way, the basic rules are the same. If you’re pairing cables with free weights, our [dumbbell chest workout](/blog/dumbbell-chest-workout) has a full press-and-fly routine to start from.
 
 ### Picking a starting weight
 

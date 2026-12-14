@@ -31,7 +31,7 @@ This is your main strength lift. Set the bench to about 30°, grip the bar sligh
 
 ### 2. Incline dumbbell press
 
-Dumbbells let each arm move on its own, which evens out side-to-side strength gaps and lets you bring your hands slightly closer together at the top. Lower the weights until you feel a stretch across your upper chest, keep your elbows at roughly 45° from your torso, and press the dumbbells up in a gentle arc.
+Dumbbells let each arm move on its own, which evens out side-to-side strength gaps and lets you bring your hands slightly closer together at the top. Lower the weights until you feel a stretch across your upper chest, keep your elbows at roughly 45° from your torso, and press the dumbbells up in a gentle arc. For a complete session built around flat and incline presses, see this [dumbbell chest workout with a no-bench option](/blog/dumbbell-chest-workout).
 
 ![Two hands pressing a pair of hex dumbbells upward during an incline dumbbell press](https://framerusercontent.com/images/vhk19faKQvvZcVFJGuOSrl88QyA.jpg)
 
