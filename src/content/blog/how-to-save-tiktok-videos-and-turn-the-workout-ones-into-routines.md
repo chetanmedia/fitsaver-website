@@ -125,7 +125,7 @@ Here’s a typical 20-minute bodyweight video, the kind that racks up saves, wri
 5. **Plank shoulder tap:** 20 taps total, hips steady, 15 seconds rest
 6. **Mountain climber:** 30 seconds at a steady pace, then 90 seconds rest before the next round
 
-Want to skip the rewatching and note-taking? Find the workout video on TikTok (or Instagram, YouTube or Facebook), tap **Share** and choose **Fitsaver**, or paste the link into the app. Fitsaver analyzes the video, picks out every exercise the creator shows, including names written on screen, and builds a step-by-step routine with sets, reps and rest. Each exercise stays linked to its moment in the original clip, so “Watch video” takes you straight to the right spot. Then edit the sets, reps and rest to match your plan, file it in a catalog like “Full body,” and add it to a day in Programs.
+Want to skip the rewatching and note-taking? Find the workout video on TikTok (or Instagram, YouTube or Facebook), tap **Share** and choose **Fitsaver**, or paste the link into the app. Fitsaver analyzes the video, picks out every exercise the creator shows, including names written on screen, and builds a step-by-step routine with sets, reps and rest. Each exercise stays linked to its moment in the original clip, so “Watch video” takes you straight to the right spot. Then edit the sets, reps and rest to match your plan, file it in a catalog like “Full body,” and add it to a day in Programs. If most of your saves live on Facebook instead, start with [how to find your Facebook saved videos](/blog/how-to-find-your-facebook-saved-videos-and-use-the-workout-ones).
 
 ## Tips for saving fitness TikToks you’ll actually use
 
