@@ -81,7 +81,7 @@ Here is how the best-known apps line up by the job they do best. Feature sets ch
 | JEFIT | Library and plan app | Browsing ready-made plans and a large exercise database | Partly, via templates |
 | Fitsaver | Video-first organizer | Turning workout videos from Instagram, TikTok, YouTube and Facebook into routines | No, it builds routines from the videos you choose |
 
-If you want one app to track sets, reps and rest, any of the loggers or Fitsaver will do it. If you want the app to decide the workout, pick a generator.
+If you want one app to track sets, reps and rest, any of the loggers or Fitsaver will do it. If you want the app to decide the workout, pick a generator. If you mostly train from reels and Hevy feels like too much typing, see our guide to [Hevy alternatives for people who train from social media videos](/blog/hevy-alternatives-for-people-who-train-from-social-media-videos).
 
 <div data-app-cta></div>
 

@@ -88,7 +88,7 @@ Several newer apps, such as RepReel, Prept, Rette, FeedLift and Reelief, also ai
 
 ### The do-it-yourself option
 
-You can also keep a notes app or spreadsheet with links and write out the sets yourself. It costs nothing and works for a handful of routines. It breaks down once you have dozens of videos, because you lose timers, logging and a weekly view.
+You can also keep a notes app or spreadsheet with links and write out the sets yourself. It costs nothing and works for a handful of routines. It breaks down once you have dozens of videos, because you lose timers, logging and a weekly view. Gym loggers have a similar gap, which we cover in [Hevy alternatives for people who train from social media videos](/blog/hevy-alternatives-for-people-who-train-from-social-media-videos).
 
 <div data-app-cta></div>
 
