@@ -1,5 +1,5 @@
 ---
-title: "Prioritizing Workouts in Schedules: How to Make Fitness Non-Negotiable"
+title: "Prioritizing Workouts: How to Fit Training Into a Busy Week"
 slug: "prioritizing-workouts-in-schedules"
 date: "2026-05-26T00:00:00.000Z"
 description: "How to prioritize workouts in a busy schedule: block the time, pick realistic session lengths, plan your week ahead and keep training when plans change."
@@ -72,7 +72,7 @@ Break workouts into short segments scattered throughout the day—three 10-minut
 
 ## Designing a Weekly Schedule: Practical Templates
 
-Below are templates tailored to different goals and lifestyles. They show how to prioritize workouts in schedules without chaos.
+Below are templates tailored to different goals and lifestyles. They show how to prioritize workouts in schedules without chaos. To put one on paper, fill in the free [weekly workout planner](/tools/weekly-workout-planner): pick a ready-made week, adjust the days and print it on one page.
 
 ### Template A — Busy Student or Early-Career Professional (30–45 minutes)
 

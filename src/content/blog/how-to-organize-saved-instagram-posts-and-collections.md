@@ -2,7 +2,7 @@
 title: "How to Organize Saved Instagram Posts and Collections"
 slug: "how-to-organize-saved-instagram-posts-and-collections"
 date: "2026-12-08T00:00:00.000Z"
-description: "How to organize saved Instagram posts into collections, clean up a messy Saved folder, fix collections that seem to disappear, and turn workout saves into plans."
+description: "How to organize saved Instagram posts into collections, clean up a messy Saved folder, fix collections that disappear and turn workout saves into plans."
 image: "https://framerusercontent.com/images/byRyT7ycYzLPCnaLaXBa4ZfOpzc.jpg"
 imageAlt: "Man standing between gym machines checking a saved workout on his phone"
 source: "site"
