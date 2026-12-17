@@ -114,7 +114,7 @@ New to lifting altogether? Start with two sessions a week for the first month, u
 
 ## How to progress each week
 
-A routine only keeps working if it gets a little harder over time. This is called progressive overload, and with dumbbells there are several simple ways to do it:
+A routine only keeps working if it gets a little harder over time. This is called progressive overload ([here’s how to track it without a spreadsheet](/blog/how-to-track-progressive-overload-without-a-spreadsheet)), and with dumbbells there are several simple ways to do it:
 
 - **Add reps first.** When you can do every set at the top of the rep range with good form, that is your signal to progress.
 - **Then add weight.** Move up to the next dumbbell and drop back to the lower end of the rep range.

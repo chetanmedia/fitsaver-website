@@ -51,7 +51,7 @@ This works because starting is the hardest part. Once your shoes are on and the 
 
 ### 3. Give yourself a reward you can see
 
-Exercise’s biggest rewards, like strength, energy and fitness, take weeks to show. Your brain needs something sooner. Make progress visible right away: a checkmark on a calendar, a growing streak count or a weight logged in your training notes. Seeing the chain grow is a reward in itself, and it makes you less willing to break it.
+Exercise’s biggest rewards, like strength, energy and fitness, take weeks to show. Your brain needs something sooner. Make progress visible right away: a checkmark on a calendar, a growing streak count or a weight logged in your training notes (see [how to track progressive overload](/blog/how-to-track-progressive-overload-without-a-spreadsheet) for a simple logging routine). Seeing the chain grow is a reward in itself, and it makes you less willing to break it.
 
 ![Woman holding a plank on a yoga mat in a bright living room](https://images.unsplash.com/photo-1758599878908-596c2042f563?crop=entropy&cs=srgb&fm=jpg&ixlib=rb-4.1.0&w=1600&q=80&auto=format)
 

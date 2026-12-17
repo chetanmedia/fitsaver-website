@@ -121,7 +121,7 @@ New lifters often worry more about the room than the workout (if the nerves feel
 - **Changing programs every week.** You can’t tell if something works if you never repeat it. Run this plan for the full four weeks.
 - **Lifting too heavy too soon.** Ego lifting usually ends in sore joints or a stalled lift. Slow, steady jumps add up faster.
 - **Skipping rest days.** Muscles get stronger between sessions, not during them. Here’s more on [how many rest days you need](/blog/rest-days-what-to-do-and-how-many-you-need) and what to do on them.
-- **Not tracking anything.** If you don’t write it down, you’ll repeat the same weights for months.
+- **Not tracking anything.** If you don’t write it down, you’ll repeat the same weights for months. Our guide to [tracking progressive overload without a spreadsheet](/blog/how-to-track-progressive-overload-without-a-spreadsheet) shows a simple way to log it.
 - **Doing only cardio.** Cardio is great, and the [NHS physical activity guidelines](https://www.nhs.uk/live-well/exercise/exercise-guidelines/physical-activity-guidelines-for-adults-aged-19-to-64/) note that strengthening work is needed in addition to your aerobic activity, not instead of it.
 
 ## Frequently asked questions
