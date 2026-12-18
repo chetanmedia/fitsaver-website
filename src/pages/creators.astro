@@ -17,9 +17,15 @@ const PERKS = [
 ];
 const NEEDS = [
   "You live in the US, Canada, the UK, Ireland, Australia or New Zealand, and most of your viewers do too",
-  "You start a new TikTok (and Instagram) account just for this, like yourname.workouts",
-  "You post one video a day. With our formats, each one takes about 5 minutes",
+  "A TikTok or Instagram account. Your own is great, or start a new one if you'd rather keep your main feed separate",
+  "Post as often as suits you. Most creators aim for one video a day",
   "You have a second phone for the demo shot (borrowing one for an hour works)",
+];
+const RULES = [
+  "Show the app working: a saved workout video turning into a step-by-step routine in FitSaver.",
+  "Say or show the name FitSaver, so viewers can find it.",
+  "Mark it as an ad: TikTok's paid partnership toggle, or #ad on Instagram.",
+  "Only demo public workout videos, and make no health or weight-loss claims.",
 ];
 const FORMATS = [
   {
@@ -80,8 +86,14 @@ const DEMO = [
     </div>
 
     <section class="cr-sec">
+      <h2>Your style, four rules</h2>
+      <p class="cr-sub">Film it your way: your hooks, your edits, your gym. Every paid video just needs these four things.</p>
+      <ul class="cr-list">{RULES.map((x) => <li>{x}</li>)}</ul>
+    </section>
+
+    <section class="cr-sec">
       <h2>Three formats that work</h2>
-      <p class="cr-sub">Pick one, change the hook to your own words, post. Workout videos are already what people watch, so FitSaver fits right in.</p>
+      <p class="cr-sub">Need ideas? Start with one of these and put the hook in your own words.</p>
       <div class="cr-formats">
         {FORMATS.map((f) => (
           <article class="cr-format">
