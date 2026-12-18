@@ -38,6 +38,8 @@ All three templates use the same week: train Monday and Tuesday, rest Wednesday,
 
 If you can’t decide, start with upper/lower. It’s the most common 4 day split for a reason: it trains everything twice a week, keeps sessions to a reasonable length and is easy to progress.
 
+**Print your week:** [open the upper/lower week in the free weekly workout planner](/tools/weekly-workout-planner?t=4+day+upper%2Flower+split&d=strength%7EUpper+A+%28heavy%29%7E60%7E%7Cstrength%7ELower+A+%28heavy%29%7E60%7E%7Crest%7ERest+or+a+walk%7E%7E%7Cstrength%7EUpper+B+%28volume%29%7E60%7E%7Cstrength%7ELower+B+%28volume%29%7E60%7E%7Crest%7ERest%7E%7E%7Crest%7ERest%7E%7E), add your start date and print it on one page for the fridge or your gym bag. Prefer the body-part or full body template? Change the day names before you print.
+
 ## Template 1: Upper/lower 4 day split for strength
 
 The upper/lower split is the classic best 4 day workout split for strength. You train upper body twice and lower body twice, with one heavier day and one lighter, higher-rep day for each. Heavy compound lifts come first while you’re fresh, followed by accessories.

@@ -1,5 +1,5 @@
 ---
-title: "5 Day Workout Split for Muscle Gain"
+title: "5 Day Workout Split for Muscle Gain: Each Muscle Twice a Week"
 slug: "5-day-workout-split-for-muscle-gain"
 date: "2026-11-20T00:00:00.000Z"
 description: "A 5 day workout split for muscle gain that trains every muscle twice a week: the full weekly schedule, routine cards, sets, reps, rest and how to progress."
@@ -57,6 +57,8 @@ Here’s the weekly layout. The two rest days fall after the lower day and after
 | Sunday | Rest | Full rest |
 
 Can’t train Monday to Saturday? Keep the order and slide it. Upper, Lower, rest, Push, Pull, Legs, rest works starting on any day. If you need ideas for what to do on the off days, see our guide to [rest days](/blog/rest-days-what-to-do-and-how-many-you-need).
+
+**Print this schedule:** [open this 5 day split in the free weekly workout planner](/tools/weekly-workout-planner?t=5+day+split+for+muscle+gain&d=strength%7EUpper+%28strength%29%7E60%7E%7Cstrength%7ELower+%28strength%29%7E60%7E%7Crest%7EWalk%2C+stretch%2C+recover%7E%7E%7Cstrength%7EPush%7E60%7E%7Cstrength%7EPull%7E60%7E%7Cstrength%7ELegs%7E60%7E%7Crest%7EFull+rest%7E%7E), set your start day and week, and print it on one page.
 
 The first two days use heavier weights and lower reps to build strength. The last three use moderate weights and more reps to pile up volume. Getting stronger in the 6 to 8 rep range makes your 10 to 15 rep sets heavier, and heavier volume is what grows muscle.
 

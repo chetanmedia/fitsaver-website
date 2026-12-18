@@ -1,8 +1,8 @@
 ---
-title: "How to Save Instagram Reels (and Actually Use the Workout Ones)"
+title: "How to Save Instagram Reels to Your Camera Roll or Collections"
 slug: "how-to-save-instagram-reels-and-actually-use-the-workout-ones"
 date: "2026-11-01T00:00:00.000Z"
-description: "How to save Instagram reels to your Saved folder, collections or camera roll, and how to turn the workout reels you save into routines you actually follow."
+description: "How to save Instagram reels to your camera roll, Saved folder or a collection, step by step, plus how to turn saved workout reels into a routine you follow."
 image: "https://framerusercontent.com/images/fhUUwMWDnlf0Nhq9DkOybLSm1y0.jpg"
 imageAlt: "How to Save Instagram Reels (and Actually Use the Workout Ones)"
 source: "site"

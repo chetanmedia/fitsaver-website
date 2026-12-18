@@ -1,5 +1,5 @@
 ---
-title: "Workout Split Guide: How to Pick the Right 3, 4, 5 or 6-Day Split"
+title: "Which Workout Split Should You Do? 3, 4, 5 or 6 Days Compared"
 slug: "workout-split-guide-how-to-pick-the-right-3-4-5-or-6-day-split"
 date: "2026-10-30T00:00:00.000Z"
 description: "How to pick a workout split: 3, 4, 5 and 6-day splits compared by goal, schedule and recovery, with a sample week for each so you can start this week."
@@ -9,7 +9,7 @@ source: "site"
 ---
 You saved the push day reel, the leg day reel and that upper body routine everyone shared last month. What you don’t have is a plan that tells you which one to do on Tuesday. That is the job of a **workout split**: a simple weekly structure that decides what you train on each day, so every session has a purpose and every muscle gets enough work and enough rest. This guide explains how a split works, how to pick the right 3, 4, 5 or 6-day option for your schedule, and gives you a routine card for each one.
 
-Want the plan built for you? The free [workout split builder](/tools/workout-split-builder) turns the number of days you can train into a full weekly schedule, with a workout for every training day. To tailor it further around your goal, session length and equipment, use our [personalized workout schedule template](/blog/personalized-workout-schedule-build-your-own-free-template).
+Want the plan built for you? The free [workout split builder](/tools/workout-split-builder) turns the number of days you can train into a full weekly schedule, with a workout for every training day. To tailor it further around your goal, session length and equipment, use our [personalized workout schedule template](/blog/personalized-workout-schedule-build-your-own-free-template). Once you’ve picked a split, the [weekly workout planner](/tools/weekly-workout-planner) prints your week on one page.
 
 ## What is a workout split?
 
