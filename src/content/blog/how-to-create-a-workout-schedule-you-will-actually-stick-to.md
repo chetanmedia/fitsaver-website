@@ -81,7 +81,7 @@ Spend five minutes each week answering three questions: Which sessions happened?
 
 ## Sample weekly workout schedules
 
-Use one of these as a starting point and adjust the days to fit your calendar.
+Use one of these as a starting point and adjust the days to fit your calendar. If your main goal is fat loss, our 4-week [New Year workout schedule to lose weight](/blog/new-year-workout-schedule-to-lose-weight-4-week-restart) builds strength, cardio and walking days up week by week.
 
 ### 3-day schedule (full body)
 

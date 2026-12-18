@@ -109,7 +109,7 @@ Afterward, walk around for two minutes while your breathing settles, then stretc
 
 ## How often to do low impact cardio
 
-Because there is very little pounding, low impact cardio is easier to recover from than running or jump-heavy HIIT. Three to five sessions a week works for most people. A simple plan is two or three of these routines plus walking on other days, alongside two strength sessions.
+Because there is very little pounding, low impact cardio is easier to recover from than running or jump-heavy HIIT. Three to five sessions a week works for most people. A simple plan is two or three of these routines plus walking on other days, alongside two strength sessions. Our 4-week [New Year workout schedule to lose weight](/blog/new-year-workout-schedule-to-lose-weight-4-week-restart) shows how to fit those days into a full week.
 
 If you also do harder intervals, keep them on separate days. Our [HIIT workout for beginners](/blog/hiit-workout-for-beginners-a-20-minute-routine) pairs well with this routine: run the HIIT session twice a week and use the low impact workout on the days in between.
 
