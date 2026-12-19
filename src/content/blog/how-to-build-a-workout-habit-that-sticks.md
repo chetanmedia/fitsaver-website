@@ -134,7 +134,7 @@ Once training feels automatic, the risk shifts from not starting to getting bore
 - **Keep the cue, change the content.** Train at the same time, but rotate in new workouts every four to eight weeks.
 - **Add small goals.** One more rep, a slightly heavier weight or a new skill gives each session a purpose.
 - **Review the month.** Look at how many sessions you completed. If the number is steady, the habit is working, even if some weeks felt slow.
-- **Protect the streak during disruptions.** On holidays or work trips, drop to your minimum rather than stopping completely. A short session keeps the identity of “someone who trains” alive.
+- **Protect the streak during disruptions.** On holidays or work trips, drop to your minimum rather than stopping completely. A short session keeps the identity of “someone who trains” alive. Our [travel workout routine](/blog/travel-workout-routine-how-to-stay-consistent-on-the-road) shows how to plan a trip week around that minimum.
 
 ![Weekly planner notebook open on a desk with a pen and ruler](https://images.unsplash.com/photo-1681583714354-5b023eee2b48?crop=entropy&cs=srgb&fm=jpg&ixlib=rb-4.1.0&w=1600&q=80&auto=format)
 

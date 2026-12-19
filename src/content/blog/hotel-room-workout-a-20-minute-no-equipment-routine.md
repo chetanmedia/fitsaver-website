@@ -71,7 +71,7 @@ Set up in a high plank with hands under shoulders and feet a little wider than h
 
 ## How to make your hotel room workout harder or easier
 
-Your energy on a trip changes a lot from day to day. Jet lag, long meetings and restaurant meals all play a part. Use these adjustments instead of skipping the session.
+Your energy on a trip changes a lot from day to day. Jet lag, long meetings and restaurant meals all play a part. Use these adjustments instead of skipping the session. For a full week on the road, including a sample travel week and a 10-minute minimum session, see our [travel workout routine guide](/blog/travel-workout-routine-how-to-stay-consistent-on-the-road).
 
 ### On a low-energy day
 

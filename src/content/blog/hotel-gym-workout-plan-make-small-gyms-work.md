@@ -110,6 +110,8 @@ Choose a weight that leaves about two reps in reserve on each set. On a trip you
 
 ## How to fit hotel gym workouts into a travel week
 
+If the hotel gym turns out to be closed or tiny, our [travel workout routine for staying consistent on the road](/blog/travel-workout-routine-how-to-stay-consistent-on-the-road) has a no-equipment backup plan.
+
 You don’t need to train every day you’re away. Let the length of the trip set the rhythm.
 
 - **2 to 3 nights:** one full-body session, plus a long walk on a free day.
