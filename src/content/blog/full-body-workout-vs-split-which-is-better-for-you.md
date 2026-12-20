@@ -20,7 +20,7 @@ A full body workout hits your legs, your push muscles (chest, shoulders and tric
 - **Typical frequency:** 2 to 4 sessions a week
 - **Session length:** about 45 to 70 minutes
 - **How often each muscle is trained:** 2 to 3 times a week
-- **Classic format:** an A/B plan that alternates two different full body workouts
+- **Classic format:** an A/B plan that alternates two different full body workouts, like this [3 day full body workout routine with Workout A and B](/blog/full-body-workout-routine-3-days-a-week)
 
 ## What is a workout split?
 

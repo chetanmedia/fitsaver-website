@@ -22,7 +22,7 @@ Dumbbells add a few specific advantages:
 
 It also lines up with public health advice. The [CDC’s physical activity guidelines for adults](https://www.cdc.gov/physical-activity-basics/guidelines/adults.html) recommend muscle-strengthening activity that works all major muscle groups on at least two days a week. Two sessions of this routine meet that target on their own, and the [NHS physical activity guidelines](https://www.nhs.uk/live-well/exercise/exercise-guidelines/physical-activity-guidelines-for-adults-aged-19-to-64/) give the same advice to strengthen the legs, hips, back, abdomen, chest, shoulders and arms at least twice a week.
 
-If you are still deciding between this approach and a body-part split, read [full body workout vs split](/blog/full-body-workout-vs-split-which-is-better-for-you) for the trade-offs.
+If you are still deciding between this approach and a body-part split, read [full body workout vs split](/blog/full-body-workout-vs-split-which-is-better-for-you) for the trade-offs. If you want a gym plan to pair with it, the [3 day full body workout routine](/blog/full-body-workout-routine-3-days-a-week) alternates two sessions across the week.
 
 ## How to choose the right dumbbell weight
 
