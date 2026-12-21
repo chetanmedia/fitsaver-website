@@ -2,7 +2,7 @@
 title: "Best Ab Workout Exercises, Ranked"
 slug: "best-ab-workout-exercises-ranked"
 date: "2026-10-28T00:00:00.000Z"
-description: "The best ab workout exercises, ranked by how hard they work your core and how easy they are to progress, with a ready-to-follow ab routine for beginners and up."
+description: "The best ab workout exercises, ranked by how hard they work your core and how easy they are to progress, plus a ready-to-follow ab routine for all levels."
 image: "https://framerusercontent.com/images/vxWvl0KitU1rJoOqU5XA8jMOE0.jpg"
 imageAlt: "Best Ab Workout Exercises, Ranked"
 source: "site"

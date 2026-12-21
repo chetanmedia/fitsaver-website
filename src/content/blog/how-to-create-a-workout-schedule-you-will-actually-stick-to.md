@@ -83,6 +83,8 @@ Spend five minutes each week answering three questions: Which sessions happened?
 
 Use one of these as a starting point and adjust the days to fit your calendar. If your main goal is fat loss, our 4-week [New Year workout schedule to lose weight](/blog/new-year-workout-schedule-to-lose-weight-4-week-restart) builds strength, cardio and walking days up week by week.
 
+**Print your schedule:** open the [3-day](/tools/weekly-workout-planner?t=3+day+full+body+schedule&d=strength~Full+body+A~45~%7Ccardio~Walk~25~%7Cstrength~Full+body+B~45~%7Crest~Rest~~%7Cstrength~Full+body+A~45~%7Ccardio~Longer+walk%2C+hike+or+bike+ride~45~%7Crest~Rest+and+weekly+review~~), [4-day](/tools/weekly-workout-planner?t=4+day+upper%2Flower+schedule&d=strength~Upper+body~50~%7Cstrength~Lower+body~50~%7Crest~Rest+or+easy+cardio~~%7Cstrength~Upper+body~50~%7Cstrength~Lower+body~50~%7Cmobility~Active+rest~20~%7Crest~Rest+and+weekly+review~~) or [5-day](/tools/weekly-workout-planner?t=5+day+push%2Fpull%2Flegs+schedule&d=strength~Push+%28chest%2C+shoulders%2C+triceps%29~50~%7Cstrength~Pull+%28back%2C+biceps%29~50~%7Cstrength~Legs~50~%7Crest~Rest~~%7Cstrength~Upper+body~50~%7Cstrength~Lower+body+and+core~50~%7Crest~Rest+and+weekly+review~~) week below in the free [weekly workout planner](/tools/weekly-workout-planner), add your start date, change any day, and print it on one page.
+
 ### 3-day schedule (full body)
 
 - **Monday:** Full body A
