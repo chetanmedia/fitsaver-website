@@ -69,7 +69,7 @@ Run this session once or twice a week. Warm up with 5 minutes of easy cardio and
 4. **Landmine press:** 3 sets of 10 reps per arm, rest 60 seconds
 5. **Feet-elevated push-up:** 2 sets, stop 1 or 2 reps before failure, rest 60 seconds
 
-Total time: about 45 minutes. No cable station? Swap the cable fly for the incline dumbbell fly (3 sets of 12). No barbell? Start with the dumbbell press and add a fourth set.
+Total time: about 45 minutes. No cable station? Swap the cable fly for the incline dumbbell fly (3 sets of 12). No barbell? Start with the dumbbell press and add a fourth set. For a full chest day that covers every angle, see our [chest workout in the gym](/blog/chest-workout-in-the-gym).
 
 **Want this on your phone?** Find a reel or video of these moves on Instagram, TikTok, YouTube or Facebook, tap Share and pick Fitsaver (or paste the link). Fitsaver turns the video into a step-by-step routine, and you can edit the sets, reps and rest to match the card above, then start the workout with rest timers and log your weights as you go.
 

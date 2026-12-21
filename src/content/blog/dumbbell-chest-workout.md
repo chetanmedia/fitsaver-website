@@ -122,7 +122,7 @@ Log what you lift each session so you can see when it’s time to move up. If yo
 
 ## How often should you do a dumbbell chest workout?
 
-For most people, one or two chest sessions a week is plenty. Beginners can start with one session of the routine card and add a second lighter day after a few weeks. If you like pairing muscle groups, a push day works well: follow the chest work with triceps and shoulder moves, as in our [chest and triceps workout](/blog/chest-and-triceps-workout).
+For most people, one or two chest sessions a week is plenty. Beginners can start with one session of the routine card and add a second lighter day after a few weeks. If you like pairing muscle groups, a push day works well: follow the chest work with triceps and shoulder moves, as in our [chest and triceps workout](/blog/chest-and-triceps-workout). Training at a full gym instead? Our [gym chest workout with barbell, cable and machine moves](/blog/chest-workout-in-the-gym) builds on the same ideas.
 
 Consistency matters more than the perfect plan. Habits form through repetition in a stable context, as the [BPS Research Digest on habit formation](https://bps.org.uk/research-digest/how-form-habit) explains, so training chest on the same days each week makes the session easier to keep.
 
