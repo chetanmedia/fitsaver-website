@@ -46,7 +46,7 @@ To follow a workout well, you need four things a reel doesn’t give you:
 3. **Rest times:** a timer, not a guess.
 4. **A distraction-free screen:** no feed, no messages, no autoplay.
 
-Structure matters more than inspiration because it removes decisions. When the plan is written down, you only have to do the next set. Habit research points the same way: behaviors repeated in the same situation become more automatic over time, as the [British Psychological Society’s Research Digest on habit formation](https://bps.org.uk/research-digest/how-form-habit) explains. A routine tied to a set day is far easier to repeat than “one of my saved reels.”
+Structure matters more than inspiration because it removes decisions. When the plan is written down, you only have to do the next set. Habit research points the same way: behaviors repeated in the same situation become more automatic over time, as the [British Psychological Society’s Research Digest on habit formation](https://bps.org.uk/research-digest/how-form-habit) explains. A routine tied to a set day is far easier to repeat than “one of my saved reels.” If most of your saves are on Instagram, this [step-by-step guide to turning Instagram workout reels into a weekly routine](/blog/instagram-workout-videos-how-to-turn-reels-into-a-real-routine) shows how to fill in missing sets, reps and rest and plan your week.
 
 <div data-app-cta></div>
 

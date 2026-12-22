@@ -53,7 +53,7 @@ Here is the pattern almost everyone falls into. You see a great glute circuit, t
 - **Too much friction mid-workout.** Scrubbing back through a 30-second clip between sets, with sweaty hands, is a good way to lose your place and your motivation.
 - **No history.** Instagram doesn’t know you did that routine on Tuesday or that you used 12 kg dumbbells, so you can’t see progress.
 
-We wrote more about finding good clips in [how to turn short-form workout reels into real routines](/blog/top-workout-reels), but the short version is simple: a saved reel is an idea. A routine is a plan. You need a step in between.
+We wrote more about finding good clips in [how to turn short-form workout reels into real routines](/blog/top-workout-reels), but the short version is simple: a saved reel is an idea. A routine is a plan. You need a step in between, and our guide on [turning Instagram workout videos into a real routine](/blog/instagram-workout-videos-how-to-turn-reels-into-a-real-routine) walks through that step from start to finish.
 
 ## Save Instagram reels with a purpose: a simple 4-step system
 
