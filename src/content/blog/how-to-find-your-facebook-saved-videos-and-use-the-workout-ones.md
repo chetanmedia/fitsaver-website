@@ -1,8 +1,8 @@
 ---
-title: "How to Find Your Facebook Saved Videos (and Use the Workout Ones)"
+title: "Facebook Saved Videos: Where to Find Them (and Saved Reels)"
 slug: "how-to-find-your-facebook-saved-videos-and-use-the-workout-ones"
 date: "2026-12-15T00:00:00.000Z"
-description: "How to find Facebook saved videos on iPhone, Android and desktop, sort them into collections, and turn the workout videos you saved into routines you follow."
+description: "Where are saved videos on Facebook? Tap Menu, then Saved. Steps for iPhone, Android and desktop, saved reels, and turning saved workouts into routines."
 image: "https://framerusercontent.com/images/byRyT7ycYzLPCnaLaXBa4ZfOpzc.jpg"
 imageAlt: "Man in a gym checking a saved workout video on his phone"
 source: "site"

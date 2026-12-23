@@ -244,3 +244,7 @@ legend small { color: var(--smoke-2); font-weight: 400; font-size: var(--step--1
 @media (prefers-reduced-motion: reduce) {
   .pl-in, .ex-in, .ex-swap { animation: none; }
 }
+.gen__next { margin-top: 1rem; padding: 1.1rem 1.2rem; }
+.gen__next p { margin: 0 0 0.8rem; font-size: var(--step--1); line-height: 1.5; }
+.gen__next .gen__next-title { margin-bottom: 0.4rem; font-size: var(--step-0); font-weight: 700; color: var(--chalk); }
+.gen__next .stores { margin-top: 0; }

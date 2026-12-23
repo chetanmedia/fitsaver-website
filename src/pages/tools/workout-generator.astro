@@ -110,6 +110,11 @@ const jsonLd = [
         <button class="btn btn--ghost" type="button" data-share>Copy link</button>
         <span class="gen__toast" role="status" data-toast></span>
       </div>
+      <aside class="gen__next tool-card">
+        <p class="gen__next-title">Follow this workout on your phone</p>
+        <p>Tap <b>Copy routine</b>, open Fitsaver and paste it as workout text: you get the same exercises as a step-by-step routine with sets, reps and rest. Saw a workout reel you like better? Share it from Instagram, TikTok, YouTube or Facebook to Fitsaver and it builds that routine too. Free for your first 5 imports.</p>
+        <Fragment set:html={storeBadgesHtml({ campaign: "tool-generator-next", size: "sm" })} />
+      </aside>
     </div>
   </section>
 

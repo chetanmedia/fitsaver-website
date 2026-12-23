@@ -79,6 +79,18 @@ How to fill it:
 4. In Notes, write a fallback: the 20-minute version you’ll do if the day goes sideways.
 5. Keep Sunday’s review short: what got done, what got skipped, and one change for next week.
 
+## Can you make a custom workout plan online for free?
+
+Yes. You don’t need a paid app or a coach to get a custom workout plan online: three free tools on this site cover the whole job, with no sign-up. Use them in this order.
+
+| What you need | Free tool | What you get |
+| --- | --- | --- |
+| A weekly structure for your days, goal and equipment | [Workout split builder](/tools/workout-split-builder) | A full week of training days with each day’s focus, filled with exercises |
+| The exercises for one session | [Workout generator](/tools/workout-generator) | A routine with sets, reps and rest that fits the minutes you have |
+| A schedule you can print or keep on the fridge | [Weekly workout planner](/tools/weekly-workout-planner) | A one-page printable week with tick boxes, totals and notes |
+
+The split builder answers the “how many days and which muscles” question, the generator fills a single day, and the planner turns the whole thing into a sheet you can print or share as a link. If the workouts you want to follow are videos you saved on Instagram, TikTok, YouTube or Facebook, share each one to Fitsaver instead: it turns the video into a step-by-step routine you can place on the right day.
+
 ![Open monthly planner with handwritten goals and a cup of coffee on a white desk](https://images.unsplash.com/photo-1506784983877-45594efa4cbe?crop=entropy&cs=srgb&fm=jpg&ixlib=rb-4.1.0&w=1600&q=80&auto=format)
 
 ## Sample custom workout schedules for common goals
@@ -109,6 +121,8 @@ If you’re brand new to the gym, our [beginner gym workout plan](/blog/beginner
 - **Thursday:** Full body strength
 - **Saturday:** Intervals or a longer walk or ride
 - **Daily:** An easy walk where you can fit one in
+
+Want one of these weeks on paper? Open it ready-filled in the free weekly planner and print it: [beginner 3 days](/tools/weekly-workout-planner?t=Beginner+3+day+schedule&d=strength~Full+body+A~40~%7Ccardio~Brisk+walk~25~%7Cstrength~Full+body+B~40~%7Crest~Rest~~%7Cstrength~Full+body+A~40~%7Ccardio~Brisk+walk~30~%7Crest~Rest+and+weekly+review~~), [muscle gain 4 days](/tools/weekly-workout-planner?t=Muscle+gain+4+day+schedule&d=strength~Upper+A+%28heavier+presses+and+rows%29~60~%7Cstrength~Lower+A+%28squat+focus%29~60~%7Crest~Rest~~%7Cstrength~Upper+B+%28volume%2C+arms+and+shoulders%29~60~%7Cstrength~Lower+B+%28hinge+focus%29~60~%7Ccardio~Easy+cardio~30~%7Crest~Rest+and+weekly+review~~) or [fat loss 4 days](/tools/weekly-workout-planner?t=Fat+loss+and+fitness+4+day+schedule&d=strength~Full+body+dumbbell+or+band+strength~40~%7Ccardio~Low+impact+cardio~25~%7Crest~Easy+walk~~%7Cstrength~Full+body+strength~40~%7Crest~Easy+walk~~%7Chiit~Intervals+or+a+longer+walk+or+ride~35~%7Crest~Rest+and+weekly+review~~). Change any day before you print.
 
 ### Busy week, 2 days, 30 minutes, anywhere
 
@@ -168,6 +182,10 @@ For more on making the plan stick, see our guide on [how to create a workout sch
 ### How do I make a personalized workout schedule for free?
 
 Answer five questions (goal, days, time, equipment, experience), pick a structure that fits your number of days, and fill in a weekly template like the one above. A notes app or spreadsheet is enough to keep it.
+
+### Is there a free personalized workout plan generator?
+
+Yes. The free [workout split builder](/tools/workout-split-builder) builds a week from your days per week, goal, session length and equipment, and the [workout generator](/tools/workout-generator) builds a single session. Both are free with no sign-up, and the [weekly planner](/tools/weekly-workout-planner) prints the result on one page.
 
 ### How many days a week should my workout schedule have?
 
