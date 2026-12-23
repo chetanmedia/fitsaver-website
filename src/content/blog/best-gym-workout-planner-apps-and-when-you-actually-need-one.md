@@ -22,7 +22,7 @@ Plenty of people make steady progress with a paper notebook. An app earns its pl
 
 ### When a notes app is enough
 
-If you run one simple program, train three days a week and already write down your weights, a notes app or notebook is fine. Use a dedicated app when the logging or the planning starts taking more effort than the training.
+If you run one simple program, train three days a week and already write down your weights, a notes app or notebook is fine. Use a dedicated app when the logging or the planning starts taking more effort than the training. If you train mostly at home with bands rather than in a gym, our guide to the [best resistance band workout apps](/blog/best-resistance-band-workout-apps) is a better fit.
 
 ## The 4 types of gym workout planner apps
 

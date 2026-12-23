@@ -13,7 +13,7 @@ A resistance band workout can build real strength with equipment that fits in a 
 
 Yes. A [2019 meta-analysis in SAGE Open Medicine](https://pmc.ncbi.nlm.nih.gov/articles/PMC6383082/) pooled eight studies with 224 participants and compared training with elastic devices against training with weight machines and dumbbells. It found that elastic resistance training produced strength gains similar to conventional resistance training, for both the upper and lower body.
 
-That makes bands a genuine option, not just a backup. They’re especially useful if you:
+That makes bands a genuine option, not just a backup (and if you want an app to plan your band sessions, see our comparison of the [best resistance band workout apps](/blog/best-resistance-band-workout-apps)). They’re especially useful if you:
 
 - Train at home with little space.
 - Travel often and want to keep training in hotel rooms.

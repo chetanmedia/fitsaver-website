@@ -11,7 +11,7 @@ If your camera roll and “Saved” folders are full of workouts you never actua
 
 ## Why the built-in “Save” button isn’t enough
 
-Every social app has a save feature. Instagram has Saved collections, TikTok has Favorites, YouTube has playlists and Facebook has Saved items. They work fine for keeping a video. They fall short the moment you try to train from it.
+Every social app has a save feature. Instagram has Saved collections, TikTok has Favorites, YouTube has playlists and Facebook has Saved items. They work fine for keeping a video. They fall short the moment you try to train from it, whether it is a gym session or one of the [resistance band workouts that band apps and organizers handle differently](/blog/best-resistance-band-workout-apps).
 
 ### The four common problems
 
