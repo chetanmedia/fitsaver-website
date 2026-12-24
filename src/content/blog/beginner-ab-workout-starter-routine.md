@@ -98,7 +98,7 @@ Beginners improve quickly on core work, so plan to make the routine a little har
 | 3 | Add a third set | 3 sets of everything, same rest |
 | 4 | Harder versions | Toe plank, straight-leg side plank, dead bug with straight legs |
 
-After four weeks, you’re ready for tougher moves like hanging knee raises, ab wheel rollouts and cable crunches. Our ranking of the [best ab workout exercises](/blog/best-ab-workout-exercises-ranked) shows which ones to add next.
+After four weeks, you’re ready for tougher moves like hanging knee raises, ab wheel rollouts and cable crunches. Our ranking of the [best ab workout exercises](/blog/best-ab-workout-exercises-ranked) shows which ones to add next. If you’d rather keep training on the floor, our [20-minute at-home ab workout with no equipment](/blog/at-home-ab-workout-no-equipment) is the natural next step.
 
 ### Where abs fit in your week
 

@@ -54,7 +54,7 @@ Finish with a plank, and add a plate on your upper back once a 60-second hold fe
 
 ## The home ab workout for men (no equipment)
 
-The home version swaps machines for bodyweight moves that train the same four patterns. All you need is a floor and, if you have one, a mat. It takes about 15 to 20 minutes.
+The home version swaps machines for bodyweight moves that train the same four patterns. All you need is a floor and, if you have one, a mat. It takes about 15 to 20 minutes. For a longer floor-only circuit with a weekly plan, see our [at-home ab workout (no equipment)](/blog/at-home-ab-workout-no-equipment).
 
 ### 1. Reverse crunch
 

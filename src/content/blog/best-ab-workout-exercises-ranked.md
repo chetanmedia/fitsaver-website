@@ -86,7 +86,7 @@ The classic oblique move closes out the list. It is popular in short workout ree
 
 ## Best ab exercises for the gym vs. at home
 
-If you train in a gym, build your sessions around the hanging leg raise, cable crunch and Pallof press, because all three let you add load. At home, the ab wheel, dead bug, reverse crunch and hollow body hold give you a complete routine with one cheap piece of equipment. Short on time? Our guide to [short and efficient workouts](/blog/short-and-efficient-workouts) shows how to fit core work into a 20-minute session.
+If you train in a gym, build your sessions around the hanging leg raise, cable crunch and Pallof press, because all three let you add load. At home, the ab wheel, dead bug, reverse crunch and hollow body hold give you a complete routine with one cheap piece of equipment. No equipment at all? Our [at-home ab workout with no equipment](/blog/at-home-ab-workout-no-equipment) builds a full routine from floor moves only. Short on time? Our guide to [short and efficient workouts](/blog/short-and-efficient-workouts) shows how to fit core work into a 20-minute session.
 
 ## How often should you train abs?
 
