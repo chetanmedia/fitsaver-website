@@ -13,7 +13,7 @@ Want the plan built for you? The free [workout split builder](/tools/workout-spl
 
 ## Why a 4 day workout split works for most lifters
 
-Four training days give you room to hit each major muscle group about twice a week while keeping three days free for recovery, work and everything else. That lines up well with public health guidance: the [CDC recommends](https://www.cdc.gov/physical-activity-basics/guidelines/adults.html) at least two days of muscle-strengthening activity each week for adults, and the [NHS suggests](https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/) working all the major muscle groups (legs, hips, back, abdomen, chest, shoulders and arms) on at least two days, with activity spread across the week.
+Four training days give you room to hit each major muscle group about twice a week while keeping three days free for recovery, work and everything else. That lines up well with public health guidance: the [CDC recommends](https://www.cdc.gov/physical-activity-basics/guidelines/adults.html) at least two days of muscle-strengthening activity each week for adults, and the [NHS suggests](https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/) working all the major muscle groups (legs, hips, back, abdomen, chest, shoulders and arms) on at least two days, with activity spread across the week. If four days is a stretch for your schedule, a [3 day workout split built for busy weeks](/blog/3-day-workout-split-best-options-for-busy-weeks) covers the same ground in less time.
 
 ### Who a workout split 4 day plan is for
 

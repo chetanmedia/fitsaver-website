@@ -48,7 +48,7 @@ Sleep, stress, job demands and other sports all eat into recovery. If you are on
 
 ## 3-day workout split: full body
 
-**Best for:** beginners, busy weeks, and anyone getting back into training. You train three non-consecutive days, such as Monday, Wednesday and Friday, and each session covers the whole body with a squat or hinge, a push, a pull and some core work. If you’re brand new, this [beginner gym workout plan for your first 4 weeks](/blog/beginner-gym-workout-plan-your-first-4-weeks) gives you two full-body workouts to alternate and a week-by-week progression. Once you’re past the first month, this [full body workout routine for 3 days a week](/blog/full-body-workout-routine-3-days-a-week) takes you through a 12-week block.
+**Best for:** beginners, busy weeks, and anyone getting back into training. You train three non-consecutive days, such as Monday, Wednesday and Friday, and each session covers the whole body with a squat or hinge, a push, a pull and some core work. If you’re brand new, this [beginner gym workout plan for your first 4 weeks](/blog/beginner-gym-workout-plan-your-first-4-weeks) gives you two full-body workouts to alternate and a week-by-week progression. Once you’re past the first month, this [full body workout routine for 3 days a week](/blog/full-body-workout-routine-3-days-a-week) takes you through a 12-week block. If you’d rather split your three days by body part, compare the [best 3 day workout split options for busy weeks](/blog/3-day-workout-split-best-options-for-busy-weeks).
 
 - **Monday:** Full body A
 - **Wednesday:** Full body B
