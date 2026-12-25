@@ -1,8 +1,8 @@
 ---
-title: "Hevy Alternatives for People Who Train From Social Media Videos"
+title: "Best Hevy Alternatives: Free Apps Like Hevy, Compared"
 slug: "hevy-alternatives-for-people-who-train-from-social-media-videos"
 date: "2026-12-16T00:00:00.000Z"
-description: "Hevy workout tracker app is great for logging, but if your workouts come from Instagram or TikTok videos, these alternatives may fit you better."
+description: "Looking for a Hevy alternative? Strong and Fitsaver compared on free plans, set logging and turning Instagram or TikTok workout videos into routines."
 image: "https://framerusercontent.com/images/byRyT7ycYzLPCnaLaXBa4ZfOpzc.jpg"
 imageAlt: "Man standing between gym machines checking a workout on his phone"
 source: "site"
