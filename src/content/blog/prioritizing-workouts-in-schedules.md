@@ -72,7 +72,7 @@ Break workouts into short segments scattered throughout the day—three 10-minut
 
 ## Designing a Weekly Schedule: Practical Templates
 
-Below are templates tailored to different goals and lifestyles. They show how to prioritize workouts in schedules without chaos. To put one on paper, fill in the free [weekly workout planner](/tools/weekly-workout-planner): pick a ready-made week, adjust the days and print it on one page.
+Below are templates tailored to different goals and lifestyles. They show how to prioritize workouts in schedules without chaos. To put one on paper, fill in the free [weekly workout planner](/tools/weekly-workout-planner): pick a ready-made week, adjust the days and print it on one page. If your sessions happen in the living room rather than a gym, try this [at-home workout schedule for busy weeks](/blog/at-home-workout-schedule-for-busy-weeks).
 
 ### Template A — Busy Student or Early-Career Professional (30–45 minutes)
 

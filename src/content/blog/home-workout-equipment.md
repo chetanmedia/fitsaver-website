@@ -11,7 +11,7 @@ A few well-chosen pieces of **home workout equipment** can turn a spare corner, 
 
 ## Why Invest in Home Workout Equipment?
 
-Home workout equipment bridges the gap between intention and action. Gyms are great, but they require commuting, membership costs, and sometimes waiting for equipment. At home, barriers drop and consistency gets a boost. With the right setup, users can:
+Home workout equipment bridges the gap between intention and action. Gyms are great, but they require commuting, membership costs, and sometimes waiting for equipment. At home, barriers drop and consistency gets a boost. Pair your gear with an [at-home workout schedule built for busy weeks](/blog/at-home-workout-schedule-for-busy-weeks) so it actually gets used. With the right setup, users can:
 
 - Train on their schedule and avoid travel time.
 - Personalize their routines—focusing on strength, cardio, mobility, or HIIT.

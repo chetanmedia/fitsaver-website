@@ -61,7 +61,7 @@ A few rules that make the slots stick:
 
 ### Step 5: Place your rest days on purpose
 
-Rest days are part of the schedule, not a gap in it. Spread hard sessions so the same muscles get at least a day off between heavy workouts, and put rest days where your week is busiest anyway. If Thursdays are always chaotic, make Thursday a planned rest day instead of a skipped workout. Mayo Clinic also recommends planning time between sessions to recover, since people who overdo it early often quit.
+Rest days are part of the schedule, not a gap in it. Spread hard sessions so the same muscles get at least a day off between heavy workouts, and put rest days where your week is busiest anyway. If Thursdays are always chaotic, make Thursday a planned rest day instead of a skipped workout. Mayo Clinic also recommends planning time between sessions to recover, since people who overdo it early often quit. If you train at home, our [at-home workout schedule for busy weeks](/blog/at-home-workout-schedule-for-busy-weeks) gives ready-made 3, 4 and 5 day plans with short sessions.
 
 ### Step 6: Write your “minimum week”
 
