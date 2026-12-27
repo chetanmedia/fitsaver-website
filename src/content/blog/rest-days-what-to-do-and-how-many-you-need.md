@@ -62,7 +62,7 @@ A rest day does not mean lying on the couch, though that is allowed. There are t
 - **Walking:** 20 to 45 minutes at a pace where you could hold a full conversation. The easiest win on any rest day.
 - **Easy cycling or swimming:** Low impact and gentle on joints. Keep it relaxed rather than turning it into a workout.
 - **Mobility and stretching:** Hips, hamstrings, upper back and shoulders are the usual tight spots. Ten to fifteen minutes is enough, and our [hip mobility exercises](/blog/hip-mobility-exercises-8-moves-for-tight-hips) make an easy 12-minute routine.
-- **Foam rolling:** Slow passes over quads, calves, glutes and upper back. Our guide to [foam rolling the IT band](/blog/foam-rolling-the-it-band-how-to-do-it-right) covers technique for the outer thigh.
+- **Foam rolling:** Slow passes over quads, calves, glutes and upper back. Our guide to [foam rolling the IT band](/blog/foam-rolling-the-it-band-how-to-do-it-right) covers technique for the outer thigh, and our [beginner’s guide to foam rolling for myofascial release](/blog/foam-rolling-for-myofascial-release-a-beginners-guide) covers the rest of the body.
 - **Gentle yoga:** A slow flow or a beginner class, not a hot power session.
 
 ### How easy is “easy”?

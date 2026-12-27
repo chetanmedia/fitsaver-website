@@ -49,7 +49,7 @@ Pick one or two per rest day. Rotate them so you don’t get bored.
 
 9. **A hip mobility session.** Hips get tight from sitting and from squats and deadlifts. Our [hip mobility exercises](/blog/hip-mobility-exercises-8-moves-for-tight-hips) make a perfect 10-minute block.
 10. **Shoulder and upper-back mobility.** Wall slides, thread-the-needle and arm circles help after pressing and pulling days.
-11. **Foam rolling.** [Harvard Health notes](https://www.health.harvard.edu/exercise-and-fitness/should-you-add-foam-rolling-to-your-workout-routine) that foam rolling helps release muscle tension, relieve soreness and improve flexibility and range of motion. Roll slowly, about 30 to 60 seconds per area, and skip anything that hurts sharply.
+11. **Foam rolling.** [Harvard Health notes](https://www.health.harvard.edu/exercise-and-fitness/should-you-add-foam-rolling-to-your-workout-routine) that foam rolling helps release muscle tension, relieve soreness and improve flexibility and range of motion. Roll slowly, about 30 to 60 seconds per area, and skip anything that hurts sharply. Our [beginner’s guide to foam rolling for myofascial release](/blog/foam-rolling-for-myofascial-release-a-beginners-guide) walks through each area step by step.
 12. **Play.** Shooting hoops, a casual game of catch, dancing in the kitchen or a walk with your kids. If it’s fun and easy, it counts.
 
 ## How to keep an active rest day actually restful

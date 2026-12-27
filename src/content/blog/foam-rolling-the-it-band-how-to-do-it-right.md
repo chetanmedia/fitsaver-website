@@ -36,7 +36,7 @@ Here’s a step-by-step method for foam rolling the IT band that keeps the press
 
 ### 1. Pick the right roller
 
-If you’re new to rolling, start with a smooth, medium-density foam roller. Textured or very firm rollers apply more pressure to a small area, which can feel like too much on the outer thigh. You can always move to a firmer roller later.
+If you’re new to rolling, start with a smooth, medium-density foam roller. Textured or very firm rollers apply more pressure to a small area, which can feel like too much on the outer thigh. You can always move to a firmer roller later. For technique on your calves, glutes, upper back and other areas, see our [beginner’s guide to foam rolling for myofascial release](/blog/foam-rolling-for-myofascial-release-a-beginners-guide).
 
 ![Close-up of a black textured foam roller resting on a wooden surface](https://framerusercontent.com/images/CqgFAOx4FZs8IWsqvWMOpcKmhmE.jpg)
 
