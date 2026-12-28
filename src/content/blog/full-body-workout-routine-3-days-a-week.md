@@ -139,7 +139,7 @@ Want rest timers and weight logs instead of a screenshot? Find a reel or video o
 
 ## Home version: no barbell needed
 
-No gym this week? Every lift has a dumbbell or bodyweight swap, so you can keep the 3 day schedule going at home.
+No gym this week? Every lift has a dumbbell or bodyweight swap, so you can keep the 3 day schedule going at home. If you want to train with no weights at all, try this [calisthenics workout routine for beginners](/blog/calisthenics-workout-routine-for-beginners), which uses the same three-day rhythm.
 
 | Gym lift | Home swap |
 |---|---|

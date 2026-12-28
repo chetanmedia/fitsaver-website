@@ -78,7 +78,7 @@ Spending less doesn’t mean settling. These practical setups fit different pric
 - Yoga mat ($15–$40)
 - One kettlebell (8–16 kg or 18–35 lb) or a basic pair of fixed dumbbells ($40–$100)
 
-This setup covers cardio, strength, mobility, and mobility—good for bodyweight progressions and band resistance training.
+This setup covers cardio, strength, mobility, and mobility—good for bodyweight progressions and band resistance training. For a no-equipment starting plan, see this [calisthenics workout routine for beginners](/blog/calisthenics-workout-routine-for-beginners).
 
 ### Balanced Home Gym — $150–$600
 

@@ -56,7 +56,7 @@ If you want more structure around how days and goals fit together, our guide on 
 
 ## What equipment you need (and what you don't)
 
-You can follow every schedule here with no equipment at all. Bodyweight squats, push-ups, lunges, glute bridges and planks train every major muscle group. A few cheap additions make progress easier as you get stronger:
+You can follow every schedule here with no equipment at all. Bodyweight squats, push-ups, lunges, glute bridges and planks train every major muscle group, and our [beginner calisthenics routine](/blog/calisthenics-workout-routine-for-beginners) shows how to make each one harder over time. A few cheap additions make progress easier as you get stronger:
 
 - **A mat** for floor work and comfort on hard floors.
 - **A pair of adjustable dumbbells or two fixed pairs** for rows, presses and goblet squats.
