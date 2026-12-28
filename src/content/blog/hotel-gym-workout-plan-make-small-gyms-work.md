@@ -2,7 +2,7 @@
 title: "Hotel Workout Plan: 40-Minute Hotel Gym Routine"
 slug: "hotel-gym-workout-plan-make-small-gyms-work"
 date: "2026-11-12T00:00:00.000Z"
-description: "A hotel workout plan for small hotel gyms: a 40-minute full-body dumbbell routine with sets, reps and rest, a 20-minute version, and swaps for any equipment."
+description: "A hotel gym workout routine for small hotel gyms: a 40-minute full-body dumbbell plan with sets, reps and rest, what hotel gyms usually have, and swaps."
 image: "https://framerusercontent.com/images/27PiDFfSrHboVWwjIpXAkPwYK3A.jpg"
 imageAlt: "Small hotel gym set up for a 40-minute hotel workout"
 source: "site"
@@ -54,6 +54,20 @@ Treadmill, bike or elliptical all work for a warm-up and a short finisher. If ev
 ### Claim a clear patch of floor
 
 You need roughly a yoga mat’s worth of space for lunges, planks and dead bugs. Set your dumbbells down there first so you don’t have to cross the room between sets.
+
+## What is usually in a hotel gym?
+
+Most hotel gyms are one room with a few cardio machines and a small strength corner. Equipment varies a lot by hotel, so treat this as what to expect, and check the hotel's website or ask the front desk if one piece matters to you.
+
+| Usually there | What to use it for | If it's missing |
+|---|---|---|
+| Treadmill, bike or elliptical | 5-minute warm-up and the cardio finisher | Bodyweight squats, jumping jacks or stair intervals |
+| Dumbbell rack (often light to moderate weights) | Goblet squats, rows, Romanian deadlifts, presses | Single-leg and single-arm versions, slower lowering |
+| Adjustable or flat bench | Presses, rows, step-ups, split squats | Floor press; a sturdy step or box for split squats |
+| Mats and open floor | Lunges, planks, dead bugs, stretching | A towel and the space next to the bed |
+| Sometimes a cable stack or functional trainer | Rows, face pulls, triceps pushdowns | Dumbbell rows and band work if you packed a band |
+
+If you find little more than a treadmill and light dumbbells, the swaps below and the [hotel room workout](/blog/hotel-room-workout-a-20-minute-no-equipment-routine) still give you a full session.
 
 ## Hotel gym exercise swaps when equipment is limited
 
@@ -145,6 +159,10 @@ Switch to single-leg and single-arm versions, slow the lowering phase to three s
 ### How many times a week should I train while traveling?
 
 Two or three full-body sessions is plenty for most trips. That meets the guideline of muscle-strengthening work on at least two days a week and leaves room for rest.
+
+### How do hotel gyms work?
+
+Hotel gyms are usually free for guests and opened with your room key. Opening hours vary: some are open around the clock, others close overnight, so check the hours at check-in. Bring your own water bottle and headphones, wipe equipment down after use, and plan a short full-body session so you are not waiting for the one bench.
 
 ### Should I follow my normal split in a hotel gym?
 
