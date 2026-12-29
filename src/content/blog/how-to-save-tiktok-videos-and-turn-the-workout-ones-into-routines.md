@@ -37,7 +37,7 @@ Favorites become a mess fast, so set up collections early.
 2. Tap **Create new collection** and give it a clear name, such as “Leg day” or “Core, 10 minutes.”
 3. Select the videos you want and tap **Add videos**.
 
-Collections are private unless you switch on the option to make them public. Name them by what you’ll do, not by who posted them. “Upper body, dumbbells” is easier to act on than “Sam’s videos.”
+Collections are private unless you switch on the option to make them public. Name them by what you’ll do, not by who posted them. “Upper body, dumbbells” is easier to act on than “Sam’s videos.” For a full folder setup and fixes when saves go missing, see our guide on [how to organize TikTok favorites and fix favorites not showing](/blog/how-to-organize-tiktok-favorites-especially-workouts).
 
 ## How to save TikTok videos to your camera roll
 
