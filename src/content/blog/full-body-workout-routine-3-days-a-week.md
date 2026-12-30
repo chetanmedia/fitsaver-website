@@ -83,6 +83,8 @@ The rule is simple: at least one rest day between full body sessions. Muscles th
 
 Any pattern with a day off between sessions works. Light walking, cycling or mobility on rest days helps recovery and keeps you near the CDC’s 150 minutes of moderate activity a week.
 
+**Print your week:** [open the classic Monday, Wednesday, Friday week in the free weekly workout planner](/tools/weekly-workout-planner?t=3+day+full+body+routine&d=strength~Full+body+A+%28squat+%2B+press%29~55~Squat%2C+RDL%2C+DB+bench%2C+cable+row%2C+lateral+raise%2C+plank%7Crest~Rest+or+walk~~%7Cstrength~Full+body+B+%28hinge+%2B+pull%29~55~Deadlift%2C+reverse+lunge%2C+overhead+press%2C+pulldown%2C+curl%2C+dead+bug%7Crest~Rest+or+walk~~%7Cstrength~Full+body+A+%28squat+%2B+press%29~55~Next+week%3A+start+with+B%7Ccardio~Optional+cardio~30~Easy+pace%7Crest~Rest~~), with Workout A and B already filled in. Change the days, print it on one page or copy the link to your phone.
+
 <div data-app-cta></div>
 
 ## How to progress for 12 weeks
