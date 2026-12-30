@@ -113,7 +113,7 @@ If two of those show up, take an easy week or cut one set from every exercise fo
 
 ## Full body workout routine card
 
-Copy this into your notes or your workout app. Alternate A and B, three days a week, with a rest day between sessions.
+Copy this into your notes or your workout app (our guide to [choosing a full body workout app](/blog/full-body-workout-apps-what-to-look-for) helps you pick one). Alternate A and B, three days a week, with a rest day between sessions.
 
 **Workout A**
 

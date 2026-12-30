@@ -73,7 +73,7 @@ This is where full body plans shine. Miss a day on a body part split and a whole
 - You enjoy focusing on one area per session
 - Most of the workout videos you save are split-style days, like chest day or leg day
 
-If four days a week sounds right, our [4 day workout split templates](/blog/4-day-workout-split-3-proven-templates-for-every-goal) give you three ready-made options. Whichever style you pick, the CDC recommends adults do [muscle-strengthening activity at least 2 days a week](https://www.cdc.gov/physical-activity-basics/guidelines/adults.html) alongside 150 minutes of moderate-intensity activity. Both approaches clear that bar easily.
+If four days a week sounds right, our [4 day workout split templates](/blog/4-day-workout-split-3-proven-templates-for-every-goal) give you three ready-made options. Whichever style you pick, the CDC recommends adults do [muscle-strengthening activity at least 2 days a week](https://www.cdc.gov/physical-activity-basics/guidelines/adults.html) alongside 150 minutes of moderate-intensity activity. Both approaches clear that bar easily. If you go full body, see [full body workout apps compared](/blog/full-body-workout-apps-what-to-look-for) to find one that fits your program.
 
 <div data-app-cta></div>
 
