@@ -28,7 +28,7 @@ Most stalls come from three habits: doing the same easy crunch variation forever
 
 ## The gym ab workout for men
 
-The gym version uses a pull-up bar or captain’s chair, a cable stack and an ab wheel. It takes about 20 to 25 minutes and fits at the end of an upper or lower body day.
+The gym version uses a pull-up bar or captain’s chair, a cable stack and an ab wheel (for a session built entirely on the cable stack, see this [cable ab workout](/blog/cable-ab-workout)). It takes about 20 to 25 minutes and fits at the end of an upper or lower body day.
 
 ### 1. Hanging knee raise or leg raise
 

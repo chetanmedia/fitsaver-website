@@ -36,7 +36,7 @@ Kneel with the wheel under your shoulders, then roll forward while keeping your 
 
 ### 3. Cable crunch
 
-Kneel facing a cable stack, hold a rope behind your head, and crunch your ribs toward your hips. Because you can add weight in small steps, it is the best way to build visible ab muscle. It is also the go-to choice if you want an ab workout for the gym that you can track week to week.
+Kneel facing a cable stack, hold a rope behind your head, and crunch your ribs toward your hips. Because you can add weight in small steps, it is the best way to build visible ab muscle. It is also the go-to choice if you want an ab workout for the gym that you can track week to week, and our [cable ab workout with six cable moves](/blog/cable-ab-workout) builds a full session around it.
 
 **Sets and reps:** 3 sets of 10 to 15. **Common mistake:** pulling with the arms or sitting back on the heels. Keep the hips still and move only your spine.
 
