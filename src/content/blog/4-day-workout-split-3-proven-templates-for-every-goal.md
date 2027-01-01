@@ -36,7 +36,7 @@ All three templates use the same week: train Monday and Tuesday, rest Wednesday,
 | Body-part | Chest and triceps | Back and biceps | Legs and core | Shoulders and arms | Muscle size, longer focused sessions |
 | Full body A/B | Full body A | Full body B | Full body A | Full body B | General fitness, simpler sessions |
 
-If you can’t decide, start with upper/lower. It’s the most common 4 day split for a reason: it trains everything twice a week, keeps sessions to a reasonable length and is easy to progress.
+If you can’t decide, start with upper/lower. It’s the most common 4 day split for a reason: it trains everything twice a week, keeps sessions to a reasonable length and is easy to progress. For all four days written out with an 8-week progression plan, see our [full 4-day upper lower workout split](/blog/upper-lower-workout-split-full-4-day-plan).
 
 **Print your week:** [open the upper/lower week in the free weekly workout planner](/tools/weekly-workout-planner?t=4+day+upper%2Flower+split&d=strength%7EUpper+A+%28heavy%29%7E60%7E%7Cstrength%7ELower+A+%28heavy%29%7E60%7E%7Crest%7ERest+or+a+walk%7E%7E%7Cstrength%7EUpper+B+%28volume%29%7E60%7E%7Cstrength%7ELower+B+%28volume%29%7E60%7E%7Crest%7ERest%7E%7E%7Crest%7ERest%7E%7E), add your start date and print it on one page for the fridge or your gym bag. Prefer the body-part or full body template? Change the day names before you print.
 

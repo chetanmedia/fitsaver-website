@@ -103,7 +103,7 @@ Alternate Workout A and Workout B on three non-consecutive days, for example Mon
 
 ### Split alternative: 4-day upper/lower
 
-Have four days? Run the same movements as an upper/lower split. Do Upper on Monday and Thursday and Lower on Tuesday and Friday, using 3 sets of 8 to 12 reps with 60 to 90 seconds of rest.
+Have four days? Run the same movements as an upper/lower split. Do Upper on Monday and Thursday and Lower on Tuesday and Friday, using 3 sets of 8 to 12 reps with 60 to 90 seconds of rest. Our [upper lower workout split plan](/blog/upper-lower-workout-split-full-4-day-plan) has a routine card for each of the four days.
 
 - **Upper:** bench press, dumbbell row, shoulder press, lat pulldown, biceps curl, triceps pushdown
 - **Lower:** squat, Romanian deadlift, reverse lunge, leg curl, calf raise, plank
