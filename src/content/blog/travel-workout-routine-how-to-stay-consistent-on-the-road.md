@@ -20,7 +20,7 @@ The fix is not more motivation. It’s fewer decisions:
 - **Attach it to something that happens anyway.** Right after you wake up, or right after you drop your bag in the room.
 - **Keep the plan on your phone, not in your memory.** You won’t remember sets and reps at 6 a.m. in a strange room.
 
-If you’ve already built a routine at home, this is the moment to protect it. Our guide to [building a workout habit that sticks](/blog/how-to-build-a-workout-habit-that-sticks) explains why small, repeatable wins matter more than perfect sessions.
+If you’ve already built a routine at home, this is the moment to protect it. Our guide to [building a workout habit that sticks](/blog/how-to-build-a-workout-habit-that-sticks) explains why small, repeatable wins matter more than perfect sessions, and our guide on [how to stay consistent with working out](/blog/how-to-stay-consistent-with-working-out) covers the weekly system that carries you through trips and busy weeks.
 
 ## What a travel workout plan should include
 

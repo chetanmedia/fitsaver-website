@@ -81,7 +81,7 @@ Variety is fun, but it adds decisions. For the first four to six weeks, repeat t
 
 ### 6. Track the streak, not the results
 
-Count sessions completed, not pounds lost. A visible streak is the clearest sign the habit is forming, and it’s fully in your control. Results follow consistency, not the other way round.
+Count sessions completed, not pounds lost. A visible streak is the clearest sign the habit is forming, and it’s fully in your control. Results follow consistency, not the other way round. For a step-by-step system with a weekly minimum, a bad-day version and a never-miss-twice rule, see [how to stay consistent with working out](/blog/how-to-stay-consistent-with-working-out).
 
 ### 7. Plan your comeback before you need it
 

@@ -71,7 +71,7 @@ Don’t try to make up for missed sessions. Treat today as day one, do the minim
 
 ## Build a plan so motivation matters less
 
-Motivation is a feeling, and feelings change. A plan doesn’t. The people who train consistently usually aren’t more motivated than you. They’ve set things up so that a low-motivation day still ends with a workout.
+Motivation is a feeling, and feelings change. A plan doesn’t. The people who train consistently usually aren’t more motivated than you. They’ve set things up so that a low-motivation day still ends with a workout, and our guide on [how to stay consistent with working out](/blog/how-to-stay-consistent-with-working-out) shows exactly how to build that setup.
 
 Three pieces make that happen:
 
